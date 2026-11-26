@@ -1,0 +1,395 @@
+/*
+Theme Name: SKT Church Pro
+Theme URI: http://www.sktthemes.net/themes/skt-church-pro/
+Author: SKT Themes
+Author URI: http://www.sktthemes.net
+Description: SKT Church is a responsive multipurpose WordPress theme which can be used for multiple purposes and industries. So photo gallery, portfolio, or any business, blogging etc can be done. It has the ability to change colour of links and certain elements so that it suits the colour of your logo. Also the theme comprises of several blocks on the homepage making it a complete theme so that one may add anything he wants on the home page. Also it uses a very easy to use theme options whereby one can easily set up social icons and other elements with ease and without having any knowledge of HTML. SKT Church is 100% responsive pixel perfect WordPress theme which comprises of different page templates and widgets to help able to edit and handle the theme easily. Can be used for any kind of business, blogging, photo, or portfolio purposes. Easy to set up menu using Appearance menus. Compatible with all major browsers and iPhone and iPad friendly as well. Comes with a beautiful parallax slider. One can also set up this theme as a store as its compatible with WooCommerce and also other popular plugins like Contact form 7. It is translation ready and can be translated for any language. Also it has custom header as well as custom background. Check demo at: http://sktthemesdemo.net/church/
+
+Version: pro1.0
+License: GNU General Public License version 3
+License URI: license.txt
+Text Domain: skt_church
+Tags: gray, white, dark, one-column, two-columns, right-sidebar, responsive-layout, custom-background, custom-header, custom-menu, editor-style, featured-images, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, photoblogging
+
+SKT Church WordPress Theme has been created by SKT Themes(sktthemes.net), 2014.
+SKT Church WordPress Theme is released under the terms of GNU GPL
+*/
+
+/*
+font-family: 'Roboto', sans-serif;
+*/
+
+*{ margin:0; padding:0; outline:none;}
+body{ margin:0; padding:0; -ms-word-wrap:break-word; word-wrap:break-word; background-color:#ffffff; line-height:20px;}
+img{ margin:0; padding:0; border:none;}
+section img, img{max-width:100%;}
+h1,h2,h3,h4,h5,h6{ margin:0 0 20px; padding:0; line-height:1.1; font-weight:300; text-transform:uppercase;}
+h1{ font-size:36px; }
+h2{ font-size:30px;}
+h3{ font-size:28px;}
+h4{ font-size:24px;}
+h5{ font-size:22px;}
+h6{ font-size:17px;}
+h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{ font-weight:600;}
+
+p{ margin:0; padding:0;}
+a{ text-decoration:none; outline:none;}
+a:hover{ text-decoration:none; outline:none;}
+ul{ list-style:none; margin:0; padding:0;}
+article ul, article ol{ margin:0 0 15px 15px;}
+article ul li{ list-style: disc;}
+.clear{ clear:both;}
+.middle-align{ margin:0 auto; padding:0;}
+.wp-caption{ margin:0; padding:0; font-size:13px; max-width:100%;}
+.wp-caption-text{ margin:0; padding:0;}
+.sticky{ margin:0; padding:0;}
+.gallery-caption{ margin:0; padding:0;}
+.alignleft, img.alignleft {display: inline; float: left; margin-right:13px; margin-top:4px; margin-bottom:6px; padding:0; }
+.alignright, img.alignright { display: inline; float: right; margin-left:10px;}
+.aligncenter, img.aligncenter { clear: both; display: block; margin-left: auto; margin-right: auto; margin-top:0; }
+.comments-area{ margin-bottom:15px;}
+.comment-list .comment-content ul { list-style:none; margin-left:15px;}
+.comment-list .comment-content ul li{margin:5px;}
+.main-container ol{list-style-position:outside; margin-left:20px;}
+.main-container ol li{margin:5px 0;}
+.toggleMenu{display:none;}
+section{ padding:70px 0 50px 0;}
+h2.section_title{ font-weight:300; font-size:30px; padding:0 0 10px 0; text-align:center;}
+#slider{ width:100%; margin:0; padding:0; position:relative; }
+body.home .fixed, body.blog .fixed{position:fixed !important; top:0 !important; margin:0; padding:0; z-index:99;}
+.fixed .header-inner .logo{ margin-top:13px !important;}
+.fixed .header-inner .nav ul li:hover ul{ top:100px !important;}
+.fixed .header-inner .nav ul li a{ padding:40px 15px !important;}
+.fixed .header-inner .nav ul li ul li a{padding-top:10px !important; padding-bottom:10px !important;}
+
+.header .header-inner .logo{float:left; margin-top:25px; margin-bottom:15px; text-align:right;}
+.header .header-inner{ margin:0 auto; padding:0; position:relative; width:1100px;}
+.header .header-inner .logo h1{font-weight:400; margin:0px; line-height:22px;}
+.header span.tagline{ font-size:13px;}
+.header .header-inner .logo a{ color:#ffffff;}
+.header .header-inner .logo img{ height:55px; }
+.head_info{ float:right; color:#fff; padding-top:10px; width:50%; text-align:right; position:relative;}
+.head_info h6{  color:#fff; text-transform:none; font-weight:400; margin:0;}
+.head_info .view-all-btn{ position:absolute; right:0; top:0px; z-index:9999;}
+.head_info .view-all-btn a{ margin:0;}
+
+.container{ width:1100px; margin:0 auto; position:relative;}
+
+/*header menu css*/
+.toggle{display: block;}
+.toggle a{width:100%; color:#ffffff; background:url(images/mobile_nav_right.png) no-repeat right center #3e3e3e; padding:10px 10px; margin-top:5px; font-size:16px;}
+.toggle a:hover{color:#ffffff !important;}
+.nav{display:none;}
+
+
+.header{width:100%; height:auto; position: absolute; padding:0; z-index:999999;}
+.header .header-inner .nav{ padding:0; text-align:right; float:right;}
+.header .header-inner .nav ul { float:right; margin:0; padding:0; font-family:'Roboto Condensed', sans-serif; font-weight:400;}
+.header .header-inner .nav ul li{display:inline-block; margin:0; position:relative;}
+.header .header-inner .nav ul li a{padding:40px 15px; display:block; text-transform:uppercase;}
+.header .header-inner .nav ul li ul li{display:block; position:relative; float:none; top:-1px;}
+.header .header-inner .nav ul li ul li a{display:block; padding-top:10px; padding-bottom:10px; position:relative; top:1px;}
+
+.header .header-inner .nav ul li ul{display:none; z-index:9999999; position:relative;}
+.header .header-inner .nav ul li:hover > ul{display:block; width:200px; position:absolute; left:0; text-align:left; background-color: rgba(51, 38, 27, 0.5);}
+.header .header-inner .nav ul li:hover ul li ul{display:none; position:relative;}
+.header .header-inner .nav ul li:hover ul li:hover > ul{display:block; position:absolute; left:200px; top:1px;}
+
+
+/* --------- Homepage --------- */
+section#videopart{ margin:-50px auto 50px; z-index:9999; position:relative; padding:0;}
+section#videopart p{color:#b0b0b0; font-size:12px;}
+.sermons-listing{ background-color:#f8f8f8; border:1px solid #f0f0f0; padding:20px; margin-bottom:25px;  border-radius:6px; -moz-border-radius:6px; -webkit-border-radius:6px; border:1px solid #f0f0f0;}
+.box_first{ float:left; width:65%;}
+.box_first img{ float:left; margin:-30px 40px 0 0; border:8px solid #ecebeb; width:100px; height:auto;}
+.box_first h5{ margin-bottom:10px; color:#454444; font-weight:600; margin-top:10px;}
+.box_second{ float:right; width:35%; text-align:right;}
+
+.social-links a{ width:69px; height:69px;line-height:69px; color:#d4d4d4; font-size:30px;  background-color:#fff; border:1px solid #cfcfcf; border-radius:50%; -moz-border-radius:50%; -o-border-radius:50%; -webkit-border-radius:50%; text-align:center;  vertical-align:middle; display:inline-block; margin:0 7px 7px; transition:0.6s; -moz-transition:0.6s; -webkit-transition:0.6s; -o-transition:0.6s;}
+.social-links a:hover{ background-color:#dd5145; color:#ffffff; border:1px solid #dd5145;}
+.social-links br{ display:none;}
+
+/* = Welcome and latest sermons  css
+-------------------------------------------------------------- */
+section#welcome{ padding:0px;}
+.welcome-wrap{ border-bottom:1px solid #efeded; padding-bottom:50px; visibility:hidden; }
+.colmnleft{float:left; width:60%; margin-right:6%;}
+.colmnleft p{ margin-bottom:20px;}
+.colmnleft h1{ margin-bottom:30px;}
+
+.colmnright{float:right; width:32%;}
+.colmnright h3{ margin-bottom:30px;}
+.list_sermons{ min-height:70px; margin-bottom:25px;}
+.list_sermons img{ float:left; margin:0 15px 0 0; border:4px solid #ececec; border-radius:2px;}
+.list_sermons h6{ margin-bottom:2px; }
+.list_sermons span{ display:block; line-height:30px; color:#989897; font-size:12px;}
+
+/*gallery css*/
+.our-projects p{text-align:center; margin-bottom:20px;}
+
+/* = Pastors and Ministries  css
+-------------------------------------------------------------- */
+.pm-wrap{ visibility:hidden;}
+.pmbox{ background-color:#f9f9f9; padding:30px; border-radius:4px; -moz-border-radius:4px; -webkit-border-radius:4px; min-height:260px;}
+.list_pastors{ min-height:100px; margin-bottom:45px;}
+.list_pastors img{float:left;  background-color:#fff; padding:5px; margin:0 15px 10px 0; border:1px solid #eeeded; width:96px; height:auto; }
+.list_pastors h6{ margin-bottom:5px; font-weight:400; }
+.list_pastors span{ display:block; line-height:30px; color:#989897; font-size:12px;}
+.list_pastors.lastpost{ margin-bottom:0;}
+
+/* = signup-newsletter css
+-------------------------------------------------------------- */
+section#newsletter{ padding-top:0;}
+.signup-newsletter { width:auto; min-height:103px; background:#d14d42; border:7px solid #ae362c; visibility:hidden; border-radius:5px; -moz-border-radius:5px; -webkt-border-radius:5px;}
+.newsletter { width:30%; padding:2% 0 2.3% 3%; background:url(images/sepretor-arrow.png) no-repeat top right; float:left;}
+.newsletter h2 { color:#fff; font-weight:300; font-size:28px; text-align:left; margin:0; padding:0; text-transform:capitalize; line-height:36px;}
+.newsletter h2 span { color:#fff; font-weight:600;}
+.newsletter p{ color:#000; font-size:12px;}
+
+.newsletter-form { width:60%; float:right; padding:2.5% 3% 2.3% 0;}
+.newsletter-form input[type="text"], .newsletter-form input[type="email"] { background:#fff; border:1px solid #b95c54 ; color:#a9a8a8; padding:15px 0 15px 20px; margin-right:8px; border-radius:5px; -moz-border-radius:5px; -webkit-border-radius:5px; -o-border-radius:5px; -ms-border-radius:5px; width:34%; float:left;}
+.newsletter-form input[type="submit"] { background:#171717; border:0; color:#fff; font:normal 20px 'Roboto', sans-serif; padding:10px 25px; height:48px; border-radius:5px; -moz-border-radius:5px; -webkit-border-radius:5px; -o-border-radius:5px; -ms-border-radius:5px; cursor:pointer; text-align:center;}
+
+.newsletter-form input[type="submit"]:hover{opacity:0.8;}
+
+/* = innerbanner css
+-------------------------------------------------------------- */
+.innerbanner{ text-align:center;}
+.innerbanner img{ position: relative; background-size:cover; width:100%; }
+
+/* = Event table css
+-------------------------------------------------------------- */
+.event-wrap{ visibility:hidden;}
+.event_table{ margin-bottom:30px;}
+.event_table .event_row{background: rgb(26, 26, 26); background: rgba(26, 26, 26, .7) ; margin-bottom:5px; color:#fff; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px;}
+.event_table .event_row:hover{ background-color:#dd5145;}
+.event_table .event_row:hover .rdmore a{ background-color:#fff; color:#dd5145;}
+.event_row .date, .event_row .title, .event_row .start_time, .event_row .place, .event_row .rdmore{display:inline-block; padding:10px 25px; line-height:70px;}
+.event_row .date{ width:9%; background-color:#dd5145; padding:20px 10px; float:left; -webkit-border-top-left-radius: 3px;
+-webkit-border-bottom-left-radius: 3px;
+-moz-border-radius-topleft: 3px;
+-moz-border-radius-bottomleft: 3px;
+border-top-left-radius: 3px;
+border-bottom-left-radius: 3px; }
+.event_row .date strong{ font:600 48px/50px "Roboto Condensed",sans-serif; float:left; }
+.event_row .date span{ float:right; width:40px; line-height:22px;}
+.event_row .title{ width:25%; font:400 20px/20px "Roboto Condensed",sans-serif; }
+.event_row .start_time{  width:15%; border-left:1px solid #6f6f6f; border-right:1px solid #6f6f6f; }
+.event_row .place{  width:20%; border-right:1px solid #6f6f6f;}
+.event_row .rdmore{  width:10.5%; text-align:center;}
+.event_row .rdmore a{ font:400 16px/18px "Roboto Condensed",sans-serif; background-color:#dd5145; color:#fff; padding:10px 15px;}
+.event_row .fa{ font-size:25px; margin-right:10px;}
+
+
+/* = latest news section css
+-------------------------------------------------------------- */
+.news-box{ background-color:#f9f9f9; width:44%; float:left; padding:25px; margin:0 2% 2% 0; min-height:108px; border-radius:4px; visibility:hidden;}
+.news-box .imbbox{float:left; width:20%; margin:0 5% 0 0;}
+.news-box .imbbox img{ width:100%; height:100%; background-color:#fff; padding:5px; border:1px solid #eeeded; border-radius:4px;}
+.news-box .date-time{ display:block; color:#989897; line-height:25px; }
+.news-box p{ margin-bottom:0px;}
+.news-box h5 { font-weight:400; font-size:19px; margin-bottom:10px; }
+.last { margin-right:0 !important;}
+.view-all-btn{ text-align:center;}
+.view-all-btn a{ font:400 15px/18px "Roboto Condensed",sans-serif; background-color:#171717; color:#fff; padding:8px 15px; text-transform:uppercase; border-radius:4px; margin:25px 0; display:inline-block; }
+
+/* = Team Member Part css
+-------------------------------------------------------------- */
+.teammember-list{ float:left; width:20.5%; margin:0 6% 6% 0; text-align:center;}
+.teammember-list img{ border-radius:50%; border:8px solid #e1e1e1;}
+.teammember-list h5{ font-size:19px; color:#323232; margin-bottom:5px; text-transform:none; font-weight:400;}
+.member-desination{ color:#989897; font-size:12px;}
+.member-social-icon{ border-top:1px solid #f3f3f3; padding:10px; margin-top:20px;}
+.teammember-list:hover .member-social-icon{ background-color:#f3f3f3; }
+.teammember-list:hover h5{ color:#d14d42;}
+.member-social-icon a{ margin:0 10px; color:#ccc;}
+h2.heading{ padding-bottom:15px;}
+.underline{ border-bottom:1px solid #efeded;}
+
+.testimonials, #ourgallery{ visibility:hidden;}
+#sidebar #testimonials ul li{ text-align:center;}
+#sidebar #testimonials ul li img{ margin-top:0; float:none;}
+/* = social icons css
+-------------------------------------------------------------- */
+.social-icons a{ width:30px; height:30px; line-height:30px; text-align:center;  vertical-align:middle; display:inline-block; margin:0 5px 10px; transition:0.6s; -moz-transition:0.6s; -webkit-transition:0.6s; -o-transition:0.6s; font-size:16px; }
+.social-icons br{ display:none;}
+
+/* --------- Pages ------- */
+.content-area{ width:1100px; margin:0 auto; padding:50px 0;}
+.site-main{ width:690px; margin:0; padding:0; float:left;}
+#sitefull{ width:100% !important;}
+#sidebar{ width:360px; float:right;}
+.sidebar-left{ float:left !important;}
+.flotRight{ float:right !important;}
+/*sidebar css*/
+aside.widget{margin-bottom:30px; background-color:#f9f9f9; padding:20px;}
+aside.widget ul{ list-style:disc; }
+h3.widget-title{ padding-bottom:15px; margin-bottom:15px;}
+#sidebar #contactform_main input[type=text], #sidebar #contactform_main input[type=email], #sidebar #contactform_main input[type=tel],#sidebar #contactform_main input[type=url], #sidebar #contactform_main textarea{width:90%; }
+#sidebar #contactform_main p{ margin-bottom:10px;}
+
+#sidebar ul li{ list-style:none;}
+#sidebar ul li a{ font:300 14px/18px "Roboto Condensed",sans-serif; background:url(images/sidebar-arrow.png) no-repeat 0 14px; padding:10px 0 10px 20px; color:#3b3b3b; border-bottom:1px dashed #d0cfcf; display:block; text-transform:uppercase;}
+#sidebar ul li a:hover{ color:#d14d42;}
+#sidebar ul li:last-child a{ border:none;}
+#nosidebar{ float:none; margin:0 auto;}
+
+/* = Footer css
+-------------------------------------------------------------- */
+#footer-wrapper{ background-color:#171717; position:relative; padding:45px 0 0;}
+.cols-4{width:21.6%; float:left; margin:0 6.5% 5% 0; }
+.widget-column-2 { width:15%;}
+.widget-column-4 { margin-right:0px !important;}
+.cols-4 h5{ font-weight:400; font-size:28px; margin-bottom:20px; padding-bottom:20px; }
+.cols-4 ul{ margin:0; padding:0;}
+.cols-4 ul li { display:block; padding:0;}
+.cols-4 ul li a { color:#fff; font:normal 12px/24px Arial, Helvetica, sans-serif; background:url(images/list-arrow.png) no-repeat 0 13px; padding:0 0 0 20px;}
+.cols-4 ul li a:hover, .cols-4 ul li.current_page_item a { background-position:left -13px; color:#dd5145; transition: all 0.5s ease 0s; }
+
+.cols-4 a.readmore span{ color:#fff;}
+.phone-no{margin-top:20px; margin-bottom:20px; line-height:24px;}
+.phone-no a{color:#d6d6d6;}
+.phone-no a:hover{color:#d6d6d6;}
+.phone-no strong {width:35%; display:inline-block;}
+.copyright-wrapper { background-color:#d14d42; position:relative; padding:15px 0;}
+.copyright-txt { float:left;}
+.design-by { float:right;}
+.footer-logo{ margin-bottom:25px;}
+.footer-logo h1{ margin-bottom:0;}
+.recent-post{ min-height:70px; margin:0 0 20px 0; border-bottom:1px dashed #2f2e2e; padding-bottom:10px;}
+.recent-post img{ float:left; width:60px; margin:3px 10px 5px 0;}
+.recent-post h6{ font-size:14px; color:#fff; margin:0 0 10px;}
+.recent-post h6:hover{color:#d14d42;}
+.recent-post.last{ border-bottom:none; margin-bottom:0; padding-bottom:0;}
+/* = Contact Form css
+-------------------------------------------------------------- */
+.wpcf7{ margin:0; padding:0; font:15px 'Roboto',san-serif; color:#d6d6d6;}
+.wpcf7 form{ margin:0; padding:0;}
+.wpcf7 form span.last{ float:none !important;}
+.wpcf7 form input[type="url"], .wpcf7 form input[type="date"], .wpcf7 form select{ background-color:#f1f1f1; border:1px solid #cccccc; padding:5px 3px; margin-top:10px; border-radius:3px; -moz-border-radius:3px; -webkit-border-radius:3px; -o-border-radius:3px; font:13px arial; color:#777777;}
+.wpcf7 form input[type="checkbox"], .wpcf7 form input[type="radio"], .wpcf7 form input[type="file"]{ margin-top:10px; padding:0;}
+span.wpcf7-list-item{ margin:0 15px 0 0 !important;}
+
+
+#contactform_main input[type=text], #contactform_main input[type=email], #contactform_main input[type=tel], #contactform_main input[type=url], #contactform_main textarea, .wpcf7 form input[type="text"], .wpcf7 form input[type="email"], .wpcf7 form input[type="tel"], .wpcf7 form textarea{width:40%; border:1px solid #eee; padding:15px; float:left; margin:0 8px 8px 0; -moz-box-shadow:    inset 0 0 5px #f1f1f1;
+   -webkit-box-shadow: inset 0 0 5px #f1f1f1;
+   box-shadow:         inset 0 0 5px #f1f1f1;}
+#contactform_main textarea, .wpcf7 form textarea{ width:85.6%; margin-right:0; height:130px;} 
+#contactform_main span.capcode{ float:left; padding:13px; margin:0 5px 0 0;  border:1px solid #eee; padding:13px; float:left; margin:0 8px 8px 0; -moz-box-shadow:    inset 0 0 5px #f1f1f1;
+   -webkit-box-shadow: inset 0 0 5px #f1f1f1;
+   box-shadow:         inset 0 0 5px #f1f1f1; }
+   
+#contactform_main input[type=submit], .wpcf7 form input[type="submit"] { font:400 20px/24px 'Roboto Condensed', sans-serif; text-transform:uppercase; cursor:pointer; }
+
+
+iframe{ border:1px solid #ccc; padding:9px; margin-bottom:25px;}
+.contact_left{ float:left; width:65%; }
+.contact_right{ float:right; width:30%;}
+.post-title{ margin-bottom:0px; font-weight:400;}
+.post-title a{ color:#3d3d3d; font-size:19px;}
+
+.blog-post-repeat .postmeta{ border-bottom:1px solid #e8e8e8; margin-bottom:15px;}
+p.read-more a{font:400 16px/22px 'Roboto Condensed', sans-serif; text-transform:uppercase; color:#3d3d3d;}
+p.read-more a span{ background-color:#333; color:#fff; width:22px; height:22px; line-height:14px; text-align:center; vertical-align:top; margin:0 0 0 6px; font-size:22px; border-radius:50%; display:inline-block;}
+p.read-more a:hover span{ background-color:#d14d42;}
+.blog-post-repeat .post-thumb img{ float:left; margin-right:15px;}
+
+/* = pricing table css
+-------------------------------------------------------------- */
+.pricing_table{font-size:15px;}
+.price_col{transition: left 0.5s;}
+.price_col{float:left; text-align:center; background:#2c3e50; color:#fff; margin-top:10px; z-index:0;}
+.pricing_table .th{font-size:24px; font-weight:bold; color:#fff; padding:10px 0;}
+.pricing_table .highlight{background:#dd5145; box-shadow:0 0 10px rgba(0,0,0,0.75); z-index:1; margin-top:0; z-index:1; position:relative;}
+.pricing_table .highlight .th{padding-top:20px;}
+.pricing_table .highlight .tf{padding-bottom:30px;}
+.pricing_table .td, .pricing_table .tf{padding:20px 0; border-top:1px #fff solid;}
+.pricing_table .tf a{background:#dd5145; color:#fff; border:1px #ccc dashed; padding:8px 12px; border-radius:5px; -moz-border-radius:5px; -webkit-border-radius:5px; -o-border-radius:5px;}
+.pricing_table .tf a:hover{background-color:#2c3e50;}
+.pricing_table .highlight .tf a{background-color:#2c3e50;}
+.pricing_table .highlight .tf a:hover{background-color:#dd5145;}
+.pricing_table.pcol1 .price_col{width:99%;}
+.pricing_table.pcol2 .price_col{width:49.5%;}
+.pricing_table.pcol3 .price_col{width:33%;}
+.pricing_table.pcol4 .price_col{width:24.75%;}
+.pricing_table.pcol5 .price_col{width:19.75%;}
+
+/*default css*/
+.error_msg{padding:10px; background:#ffd3ce; color:#e00; border:1px #e00 solid; margin:15px 0;}
+.success_msg{padding:10px; background:#dcffc5; color:#070; border:1px #070 solid; margin:15px 0;}
+.spacer20{height:20px; clear:both;}
+.pagination{display:table; clear:both;}
+.pagination ul{list-style:none; margin:20px 0;}
+.pagination ul li{display:inline; float:left; margin-right:5px;}
+.pagination ul li span, .pagination ul li a{background:#303441; color:#fff; padding:5px 10px; display:inline-block;}
+.pagination ul li .current, .pagination ul li a:hover{background:#dd5145;}
+h1.entry-title, h1.page-title{padding-bottom:20px; line-height:30px;}
+article.tag-sticky-2{background:#f6f6f6; padding:10px;}
+article img{height:auto; margin-bottom:15px;}
+article p{margin:5px 0 20px 0;}
+.post-date{display:inline;}
+.post-comment{display:inline;}
+.post-categories{display:inline;}
+.post-tags{display:inline;}
+form.search-form{margin-bottom:15px;}
+input.search-field, .post-password-form input[type=password]{border:1px #eee solid; padding:8px 15px; border-radius:5px; -moz-border-radius:5px; -webkit-border-radius:5px;}
+input.search-submit, .post-password-form input[type=submit]{border:none; color:#ffffff; padding:8px 15px; cursor:pointer; border-radius:5px; -moz-border-radius:5px; -webkit-border-radius:5px;}
+
+/*photo gallery csss*/
+.photobooth .filter-gallery {position:relative; display:table; width: auto; margin:40px auto; text-align:center;  background-color:#d14d42; border-radius:4px; -moz-border-radius:4px; -webkit-border-radius:4px; }
+.photobooth .filter-gallery ul {list-style:none !important; overflow:hidden; margin:0; }
+.photobooth .filter-gallery ul li {float:left; padding:0; width:auto; list-style:none;}
+.photobooth .filter-gallery ul li a{ font:300 16px/24px 'Roboto Condensed',san-serif; display:block; padding:15px; color:#fff;}
+.photobooth .filter-gallery ul li.current a{font-weight:600;}
+.photobooth .gallery ul{list-style:none !important; margin:0;}
+.photobooth .gallery ul li {background:#000; float:left; cursor:pointer; position:relative; -webkit-transition:all 0.6s ease-in-out; -moz-transition:all 0.6s ease-in-out; -ms-transition:all 0.6s ease-in-out; -o-transition:all 0.6s ease-in-out; transition:all 0.6s ease-in-out; background:url("images/camera-icon.png") 50% 0 no-repeat; margin:0 2px 2px 0; width:24.8%; line-height:40px; list-style:none;}
+.photobooth .gallery ul li p {color:#111; margin:0; padding:10px 0; position:absolute; width:100%; display:none; text-align:center; bottom:0; opacity:0.8; -webkit-transition:all 0.6s ease-in-out; -moz-transition:all 0.6s ease-in-out; -ms-transition:all 0.6s ease-in-out; -o-transition:all 0.6s ease-in-out; transition:all 0.6s ease-in-out; }
+.photobooth .gallery ul li p span {margin-top:0px; display:block; font-weight:bold; }
+.photobooth .gallery ul li strong {color:#fff; margin:0; padding:10px 0; position:absolute; display:none; text-align:center; bottom:0; opacity:0.8; width:100%;}
+.photobooth .gallery ul li img {vertical-align:middle; display:block; width:100%; margin:0;}
+.photobooth .gallery ul li:hover img {opacity:0.3; }
+.photobooth .gallery ul li:hover strong {color:#fff; margin:0; padding:10px 0; position:absolute; display:block; text-align:center; bottom:50%; opacity:0.8; }
+.photobooth .gallery ul li:hover p {color:#111; margin:0; padding:10px 0; position:absolute; display:block; text-align:center; bottom:0; opacity:0.8; }
+.photobooth .gallery ul li:hover p span {margin-top:20px; display:block;}
+#sitefull .photobooth .gallery ul li{ width:24.5%;}
+
+.nav-previous{float:left; margin-top:10px; margin-bottom:10px;}
+.nav-next{float:right; margin-top:10px; margin-bottom:10px;}
+nav.post-navigation{padding:10px 0 20px;}
+.accordion-box h2.active{color:#dd5145; border-bottom:1px solid #ccc;}
+
+
+.comment-list, ol.comment-list{list-style:none; margin-left:0; margin-top:20px; margin-bottom:20px;}
+.comment-list ul, ol.comment-list ul{list-style:none;}
+.comment-list li.comment{margin-top:20px;}
+.comment-list .comment-content h1, .comment-list .comment-content h2, .comment-list .comment-content h3, .comment-list .comment-content h4, .comment-list .comment-content h5, .comment-list .comment-content h6{margin-top:15px;}
+
+
+/* Buttons */
+.button{ font:300 18px/22px 'Roboto Condensed', sans-serif; padding:8px 20px; display:inline-block; border-radius:4px; -moz-border-radius:4px; -webkit-border-radius:4px; -o-border-radius:4px; -ms-border-radius:4px;}
+
+/* woocommerce CSS
+================================================*/
+a.added_to_cart{background:#e1472f; padding:5px; display:inline-block; color:#fff; line-height:1;}
+a.added_to_cart:hover{background:#000000;}
+a.button.added:before{content:'' !important;}
+#bbpress-forums ul li{padding:0;}
+#subscription-toggle a.subscription-toggle{padding:5px 10px; display:inline-block; color:#e1472f; margin-top:4px;}
+textarea.wp-editor-area{border:1px #ccc solid;}
+.woocommerce input[type=text], .woocommerce textarea{border:1px #ccc solid; padding:4px;}
+form.woocommerce-ordering select{ padding:5px; color:#777777;}
+.woocommerce table.shop_table th, .woocommerce-page table.shop_table th{ font-family:'Roboto Condensed',san-serif; color:#ff8a00;}
+.woocommerce ul.products li.product .price, .woocommerce-page ul.products li.product .price{ color:inherit !important;}
+h1.product_title, p.price{ margin-bottom:10px;}
+.woocommerce table.shop_table th, .woocommerce-page table.shop_table th{ font-family:'Roboto Condensed',san-serif; color:#ff6d84;}
+.woocommerce ul.products li, #payment ul.payment_methods li{ list-style:none !important;}
+.woocommerce ul.products li.product .price, .woocommerce-page ul.products li.product .price{ color:inherit !important;}
+.woocommerce table.shop_table th, .woocommerce table.shop_table td{ border-bottom:0px !important}
+
+/*post nav css*/
+.post-nav{ clear:left; margin-top:40px;}
+.prev-page, .next-page{ margin:0; padding:0;}
+.prev-page a{ float:left;}
+.next-page a{ float:right;}
+.prev-page a, .next-page a{background-color:#333333; padding:5px 10px; color:#ffffff; font:15px 'Roboto',san-serif;}
+.prev-page a:hover, .next-page a:hover{ color:#ffffff; background-color:#dd5145;}
