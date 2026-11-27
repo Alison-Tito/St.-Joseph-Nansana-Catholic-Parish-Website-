@@ -12,3 +12,11 @@
    php_flag log_errors On
 </IfModule>
 # END cPanel-generated php ini directives, do not edit
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^contact/$ /contact [R=301,L]
+  RewriteRule ^contact$ contact-us.html [L]
+  RewriteRule ^give/$ /give [R=301,L]
+  RewriteRule ^give$ give.html [L]
+</IfModule>, do not edit

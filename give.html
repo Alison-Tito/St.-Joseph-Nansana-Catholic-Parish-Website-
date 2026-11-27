@@ -3,10 +3,321 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=index.html#give">
-  <title>Give | St. Joseph Catholic Parish, Nansana</title>
+  <meta name="description" content="Learn about St. Joseph Catholic Parish, Nansana projects and verified ways to support the parish mission.">
+  <meta property="og:title" content="Projects &amp; Giving | St. Joseph Catholic Parish, Nansana">
+  <meta property="og:description" content="Support parish projects and learn how to give through official, verified channels.">
+  <link rel="canonical" href="https://stjosephnansanacatholicparish.org/give">
+  <title>Projects &amp; Giving | St. Joseph Catholic Parish, Nansana</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#1f3a5f;--deep:#142842;--gold:#c9a227;--gold-light:#e8c964;--cream:#faf7f0;--sand:#efe9dc;--ink:#222;--muted:#5a5346;--line:#e2dacb;--danger:#a63732}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif}
+    img{display:block;max-width:100%}
+    a{color:var(--navy)}
+    .container{max-width:1200px;margin:0 auto;padding:0 24px}
+    .utility{background:var(--deep);color:#fff;font-size:14px}
+    .utility .container{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
+    .utility-links{display:flex;align-items:center;gap:16px}
+    .utility a{color:#fff;text-decoration:none}
+    .site-header{position:relative;z-index:10;background:#fff;border-bottom:3px solid var(--gold)}
+    .header-inner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 28px;padding-top:12px;padding-bottom:12px}
+    .brand{grid-column:1/-1;display:flex;align-items:center;gap:14px;color:var(--navy);text-decoration:none}
+    .brand img{width:60px;height:60px;object-fit:contain}
+    .brand-name{font:700 25px/1.1 "Cormorant Garamond",Georgia,serif}
+    .brand-location{display:block;margin-top:3px;color:var(--muted);font-size:12px;letter-spacing:.08em}
+    .main-nav{grid-column:1/-1;display:flex;align-items:center;gap:5px 18px;white-space:nowrap}
+    .main-nav a{padding:8px 0;color:var(--ink);font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
+    .main-nav a:hover,.main-nav a.active{color:var(--navy)}
+    .main-nav a.active{border-bottom:2px solid var(--gold)}
+    .main-nav .give{padding:9px 20px;border-radius:999px;background:var(--gold);color:#1b1b1b}
+    .menu-button{display:none;grid-column:2;grid-row:1;border:0;border-radius:8px;background:var(--navy);color:#fff;padding:10px 14px;font:700 15px "Source Sans 3",sans-serif}
+    .hero{position:relative;min-height:330px;display:flex;align-items:flex-end;background:#142842 url("images/church%20exterior%201.jpeg") center 48%/cover no-repeat;color:#fff}
+    .hero:before{position:absolute;inset:0;content:"";background:linear-gradient(0deg,rgba(20,40,66,.94),rgba(20,40,66,.14))}
+    .hero-content{position:relative;width:100%;padding:48px 24px}
+    .hero-inner{max-width:1200px;margin:0 auto}
+    .eyebrow{color:var(--gold-light);font-size:14px;font-weight:700;letter-spacing:.12em}
+    h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1}
+    h1{margin:8px 0 0;font-size:56px}
+    .intro{max-width:1200px;margin:0 auto;padding:32px 24px 12px}
+    .intro p{max-width:930px;margin:0;font-size:19px}
+    .section{max-width:1200px;margin:0 auto;padding:44px 24px;scroll-margin-top:24px}
+    .section-heading{margin-bottom:22px}
+    .section-heading .eyebrow{color:#6b5a1e}
+    .section-heading h2{margin:6px 0 0;color:var(--navy);font-size:40px}
+    .section-heading p{max-width:900px;margin:10px 0 0;color:var(--muted)}
+    .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .project-card{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 6px 20px rgba(20,40,66,.07)}
+    .project-image img{width:100%;height:205px;object-fit:cover}
+    .project-image figcaption{padding:7px 16px;background:var(--sand);color:var(--muted);font-size:13px}
+    .project-body{padding:20px}
+    .project-body h3{margin:0 0 8px;color:var(--navy);font-size:27px}
+    .project-body>p{margin:0 0 16px;color:var(--muted)}
+    .progress-label{display:flex;justify-content:space-between;gap:10px;margin-bottom:7px;color:var(--navy);font-size:14px;font-weight:700}
+    .progress-placeholder{min-height:38px;display:grid;place-items:center;padding:6px 10px;border:1px dashed #aa9b76;border-radius:7px;background:repeating-linear-gradient(135deg,#faf7f0,#faf7f0 8px,#f2ecdf 8px,#f2ecdf 16px);color:#514a3b;font-size:13px;font-weight:700;text-align:center}
+    .project-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+    .project-facts div{padding:11px 12px;border-radius:8px;background:var(--cream)}
+    .project-facts dt{color:var(--muted);font-size:13px}
+    .project-facts dd{margin:3px 0 0;color:var(--navy);font-weight:700}
+    .button{display:inline-block;padding:12px 18px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:700 15px "Source Sans 3",sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+    .button:hover{background:#294b78}
+    .button.gold{background:var(--gold);color:#1b1b1b}
+    .button.gold:hover{background:var(--gold-light)}
+    .text-link{font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+    .finance-note{margin-top:20px;padding:14px 18px;border-left:4px solid var(--gold);background:var(--sand);color:#4a4436;font-size:14px}
+    .ways-section{max-width:none;padding:50px 24px;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .ways-inner{max-width:1152px;margin:0 auto}
+    .ways-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+    .way-card{padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--cream)}
+    .way-card h3{margin:0 0 8px;color:var(--navy);font-size:25px}
+    .way-card p{margin:0 0 10px}
+    .way-card p:last-child{margin-bottom:0}
+    .pending{color:#6a4e0a;font-weight:700}
+    .project-reference{max-width:650px;margin:26px 0 0}
+    .project-reference label{display:block;margin-bottom:6px;color:var(--navy);font-weight:700}
+    .project-reference select{width:100%;min-height:46px;padding:9px 12px;border:1px solid #bfb6a3;border-radius:7px;background:#fff;color:var(--ink);font:400 16px "Source Sans 3",sans-serif}
+    .reference-help{margin:8px 0 0;color:var(--muted);font-size:14px}
+    .giving-warning{margin:24px 0 0;padding:16px 18px;border:2px solid var(--danger);border-radius:10px;background:#fff7f5;color:#4e2e2b}
+    .giving-warning strong{color:var(--danger)}
+    .small-note{margin:12px 0 0;color:var(--muted);font-size:14px}
+    .thank-you{max-width:950px;margin:0 auto;padding:10px 24px 50px;text-align:center}
+    .thank-you h2{margin:0 0 8px;color:var(--navy);font-size:34px}
+    .thank-you p{margin:0;color:var(--muted);font-size:18px}
+    footer{padding:50px 24px 22px;background:var(--deep);color:#e4e8ef}
+    .footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+    footer h2,footer h3{margin:0 0 10px;color:var(--gold-light);font-family:"Source Sans 3",sans-serif;font-size:16px}
+    footer p{margin:5px 0}
+    footer a{color:#fff}
+    .footer-links{display:flex;flex-direction:column;gap:6px}
+    .footer-bottom{max-width:1200px;display:flex;justify-content:space-between;gap:16px;margin:34px auto 0;padding-top:16px;border-top:1px solid #2e4a70;font-size:14px}
+    @media(max-width:1050px){.main-nav{gap:4px 10px}.main-nav a{font-size:14px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:900px){
+      .utility .container{align-items:flex-start;padding-top:8px;padding-bottom:8px}
+      .brand{grid-column:1;grid-row:1}
+      .menu-button{display:block}
+      .main-nav{display:none;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}
+      .main-nav.open{display:grid}
+      .main-nav a{padding:8px}
+      .ways-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .footer-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:600px){
+      body{font-size:16px}
+      .container{padding-right:16px;padding-left:16px}
+      .brand img{width:50px;height:50px}
+      .brand-name{font-size:19px}
+      .brand-location{font-size:10px}
+      .main-nav{grid-template-columns:1fr}
+      .hero{min-height:270px;background-position:center}
+      .hero-content{padding:36px 16px}
+      h1{font-size:42px}
+      .intro{padding:24px 16px 8px}
+      .intro p{font-size:17px}
+      .section{padding:34px 16px}
+      .section-heading h2{font-size:34px}
+      .project-grid,.ways-grid{grid-template-columns:1fr}
+      .project-image img{height:190px}
+      .ways-section{padding:38px 16px}
+      .thank-you{padding:8px 16px 38px}
+      .footer-grid{grid-template-columns:1fr}
+      .footer-bottom{flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <p>Redirecting to <a href="index.html#give">projects and ways to give</a>.</p>
+  <div class="utility">
+    <div class="container">
+      <span>Nansana · Archdiocese of Kampala</span>
+      <div class="utility-links">
+        <a href="mailto:nansanaparish@gmail.com">Email the parish</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="St. Joseph Catholic Parish home">
+        <img src="images/logo.png" alt="">
+        <span><span class="brand-name">St. Joseph Catholic Parish</span><span class="brand-location">NANSANA · ARCHDIOCESE OF KAMPALA</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="mass.html">Mass &amp; Sacraments</a>
+        <a href="word.html">Word for the Day</a>
+        <a href="parish-life.html">Parish Life</a>
+        <a href="news.html">News &amp; Media</a>
+        <a href="contact-us.html">Contact</a>
+        <a class="give active" href="give.html" aria-current="page">Give</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content"><div class="hero-inner">
+        <div class="eyebrow">PROJECTS · SERVICE · STEWARDSHIP</div>
+        <h1 id="page-title">Projects &amp; Giving</h1>
+      </div></div>
+    </section>
+
+    <div class="intro">
+      <p>Our mission is to build a self-sustaining parish. Every gift, large or small, helps us care for souls, serve the needy and leave a strong parish for the next generation. Thank you for walking with us.</p>
+    </div>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div class="eyebrow">A SHARED PARISH MISSION</div>
+        <h2 id="projects-title">Current projects</h2>
+        <p>Learn about the purpose of each project. Costs, contributions received and target dates will be published after confirmation by the Finance Committee.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" id="project-ora-et-labora">
+          <figure class="project-image">
+            <img src="images/church%20exterior%201.jpeg" alt="St. Joseph Nansana parish exterior">
+            <figcaption>Parish photo; project-specific image or architect's drawing to be added.</figcaption>
+          </figure>
+          <div class="project-body">
+            <h3>Ora et Labora Commercial Building</h3>
+            <p>“Pray and Work”: rental income that funds the parish's mission and helps make it self-sustaining.</p>
+            <div class="progress-label"><span>Project progress</span><span>Not yet published</span></div>
+            <div class="progress-placeholder" role="img" aria-label="Progress figures are awaiting Finance Committee confirmation">Awaiting confirmed figures</div>
+            <dl class="project-facts">
+              <div><dt>Total cost</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Raised so far</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Target date</dt><dd>Awaiting confirmation</dd></div>
+            </dl>
+            <a class="button gold" href="#ways-to-give" data-project="ora-et-labora">Give to this project</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="project-grotto">
+          <figure class="project-image">
+            <img src="images/church%20exterior%202.jpeg" alt="St. Joseph Nansana parish grounds">
+            <figcaption>Parish photo; Grotto project image to be added.</figcaption>
+          </figure>
+          <div class="project-body">
+            <h3>Grotto of Mother Mary</h3>
+            <p>A place of prayer to Our Lady for the rosary, quiet devotion and pilgrim visits.</p>
+            <div class="progress-label"><span>Project progress</span><span>Not yet published</span></div>
+            <div class="progress-placeholder" role="img" aria-label="Progress figures are awaiting Finance Committee confirmation">Awaiting confirmed figures</div>
+            <dl class="project-facts">
+              <div><dt>Total cost</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Raised so far</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Target date</dt><dd>Awaiting confirmation</dd></div>
+            </dl>
+            <a class="button gold" href="#ways-to-give" data-project="grotto">Give to this project</a>
+          </div>
+        </article>
+
+        <article class="project-card" id="project-adoration-chapel">
+          <figure class="project-image">
+            <img src="images/church%20interior%204.jpeg" alt="Current St. Joseph parish sanctuary">
+            <figcaption>Current parish sanctuary; Adoration Chapel image to be added.</figcaption>
+          </figure>
+          <div class="project-body">
+            <h3>Adoration Chapel</h3>
+            <p>A dedicated chapel for prayer before the Blessed Sacrament.</p>
+            <div class="progress-label"><span>Project progress</span><span>Not yet published</span></div>
+            <div class="progress-placeholder" role="img" aria-label="Progress figures are awaiting Finance Committee confirmation">Awaiting confirmed figures</div>
+            <dl class="project-facts">
+              <div><dt>Total cost</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Raised so far</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Target date</dt><dd>Awaiting confirmation</dd></div>
+            </dl>
+            <a class="button gold" href="#ways-to-give" data-project="adoration-chapel">Give to this project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ways-section" id="ways-to-give" aria-labelledby="ways-title">
+      <div class="ways-inner">
+        <div class="section-heading">
+          <div class="eyebrow">THANK YOU FOR YOUR SUPPORT</div>
+          <h2 id="ways-title">Ways to give</h2>
+          <p>Use only official parish channels. Payment details are shown here only after written confirmation by the Parish Priest.</p>
+        </div>
+        <div class="ways-grid">
+          <article class="way-card">
+            <h3>Mobile Money · MTN / Airtel</h3>
+            <p class="pending">Number and registered name awaiting written confirmation.</p>
+            <p>Verified mobile-money details and a copy button will be published here once confirmed.</p>
+          </article>
+          <article class="way-card">
+            <h3>Bank transfer</h3>
+            <p class="pending">Bank, account name and account number awaiting written confirmation.</p>
+            <p>Verified bank details and copy buttons will be published here once confirmed.</p>
+          </article>
+          <article class="way-card">
+            <h3>In person</h3>
+            <p>Give through the Sunday collection or at the parish office. Please request an official receipt.</p>
+            <a class="text-link" href="contact-us.html">Contact the parish office</a>
+          </article>
+        </div>
+        <div class="project-reference">
+          <label for="project-reference">Project to include as your payment reference</label>
+          <select id="project-reference">
+            <option value="general">General parish giving</option>
+            <option value="ora-et-labora">Ora et Labora Commercial Building</option>
+            <option value="grotto">Grotto of Mother Mary</option>
+            <option value="adoration-chapel">Adoration Chapel</option>
+          </select>
+          <p class="reference-help">When making a contribution, include the project name as the reference (for example, “GROTTO”).</p>
+        </div>
+        <div class="giving-warning"><strong>Give only through official parish channels.</strong> Do not send money to a mobile-money number or bank account unless its details have been confirmed in writing by the Parish Priest and published by the parish. Until then, use the Sunday collection or parish office and request an official receipt.</div>
+        <p class="small-note">Need clarification? <a href="contact-us.html?group=Official%20giving%20details#contact-us-5">Contact the parish about giving information</a>.</p>
+      </div>
+    </section>
+
+    <section class="thank-you" aria-labelledby="thank-you-title">
+      <h2 id="thank-you-title">Thank you</h2>
+      <p>Thank you for walking with St. Joseph Nansana. Your generosity supports the life and mission of our parish.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h2>St. Joseph Catholic Parish</h2><p>Kampala-Hoima Road, Nansana</p><p>P.O. Box 24304, Nansana</p><p>Archdiocese of Kampala</p></div>
+      <div><h3>Contact</h3><p>Email: <a href="mailto:nansanaparish@gmail.com">nansanaparish@gmail.com</a></p><p><a href="contact-us.html">Contact form</a></p></div>
+      <div><h3>Quick links</h3><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="leadership.html">Leadership</a><a href="mass.html">Mass &amp; Sacraments</a><a href="word.html">Word for the Day</a><a href="parish-life.html">Parish Life</a><a href="news.html">News &amp; Media</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© St. Joseph Catholic Parish Nansana · Archdiocese of Kampala</span><a href="privacy/index.html">Privacy &amp; photo consent</a></div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const mainNav = document.querySelector("#main-nav");
+    menuButton.addEventListener("click", () => {
+      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isExpanded));
+      mainNav.classList.toggle("open", !isExpanded);
+    });
+    mainNav.addEventListener("click", event => {
+      if (event.target.closest("a")) {
+        menuButton.setAttribute("aria-expanded", "false");
+        mainNav.classList.remove("open");
+      }
+    });
+
+    const projectReference = document.querySelector("#project-reference");
+    const projectLinks = document.querySelectorAll("[data-project]");
+    function setProjectReference(projectId) {
+      const option = [...projectReference.options].find(item => item.value === projectId);
+      if (option) {
+        projectReference.value = option.value;
+      }
+    }
+    projectLinks.forEach(link => {
+      link.addEventListener("click", () => setProjectReference(link.dataset.project));
+    });
+    const initialProjectId = window.location.hash.replace("#project-", "");
+    setProjectReference(initialProjectId);
+  </script>
 </body>
 </html>
