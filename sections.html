@@ -1,0 +1,132 @@
+<!--
+  St. Joseph Catholic Parish, Nansana — two new homepage sections
+  =================================================================
+  Paste into index.html:
+
+  1) PODCAST section  -> paste right AFTER the Word for the Day section
+                         (<section class="section reflection-wrap" id="word"> ... </section>)
+  2) VATICAN section  -> paste right AFTER the News section
+                         (<section class="section" id="news"> ... </section>)
+  3) STYLES           -> paste the <style> block once, inside <head> (or into your stylesheet)
+  4) IMAGES           -> upload the two files in the images/ folder of this package
+                         (church-front.jpg, logo-st-joseph.png) into the site's images/ folder
+
+  OPTIONAL - parish logo in the site header: the header currently shows images/logo.png
+  (which only reads "CHURCH"). To use the St. Joseph emblem there, change that <img> to
+      <img src="images/logo-st-joseph.png" alt="St. Joseph Catholic Parish logo" style="height:48px;width:48px">
+
+  Optional: in the "From the Vatican" card of the News section, change
+      href="https://www.vaticannews.va/"  ->  href="#vatican"
+  (and remove target="_blank") so the card scrolls to the new widget.
+
+  Uses the site's existing classes (section, section-title, muted, button)
+  and colour variables (--navy, --gold, --cream, --sand, --line, --muted).
+-->
+
+<!-- ============ 3) STYLES (paste once in <head>) ============ -->
+<style>
+  /* --- Podcast --- */
+  .podcast-wrap{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:start}
+  .podcast-cover{background:var(--navy);border-radius:14px;padding:0 22px 26px;text-align:center;color:#fff;position:sticky;top:20px;overflow:hidden}
+  .podcast-cover .cover-banner{display:block;width:calc(100% + 44px);margin:0 -22px;height:150px;object-fit:cover}
+  .podcast-cover .cover-logo{width:110px;height:110px;object-fit:contain;border-radius:50%;margin-top:-55px;position:relative;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+  .podcast-cover h3{font-family:"Cormorant Garamond",serif;font-size:26px;margin:16px 0 4px;color:#fff}
+  .podcast-cover .host{color:var(--gold-light);font-weight:600;font-size:15px}
+  .podcast-cover p{color:#d8dee8;font-size:15px;margin:12px 0 0}
+  .episode-list{display:grid;gap:16px}
+  .episode{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:18px 20px}
+  .episode .ep-meta{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .episode h4{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--navy);margin:4px 0 6px}
+  .episode p{margin:0 0 12px;color:var(--ink)}
+  .episode audio{width:100%;height:40px}
+  .episode .ep-video{position:relative;padding-top:56.25%;border-radius:8px;overflow:hidden}
+  .episode .ep-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  /* --- Vatican --- */
+  .vatican-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+  .vatican-head img{width:64px;height:64px;object-fit:contain}
+  .vatican-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;overflow:hidden}
+  .vatican-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-weight:600}
+  .vatican-links a{color:var(--navy)}
+  @media (max-width:800px){.podcast-wrap{grid-template-columns:1fr}.podcast-cover{position:static}}
+</style>
+
+
+<!-- ============ 1) PODCAST — paste after the Word for the Day section ============ -->
+<section class="section" id="podcast">
+  <h2 class="section-title">Podcast: A Word from Fr Larry</h2>
+  <div class="podcast-wrap">
+
+    <aside class="podcast-cover">
+      <img class="cover-banner" src="images/church-front.jpg" alt="St. Joseph Catholic Church, Nansana">
+      <img class="cover-logo" src="images/logo-st-joseph.png" alt="St. Joseph Catholic Parish emblem">
+      <h3>A Word from Fr Larry</h3>
+      <div class="host">Msgr. Dr. Lawrence L. Ssemusu<br>Parish Priest</div>
+      <p>Short reflections on the Sunday readings, the seasons of the Church and daily Christian life, from our Parish Priest.</p>
+    </aside>
+
+    <div class="episode-list">
+      <!--
+        HOW TO ADD AN EPISODE: copy one <article class="episode"> block and change:
+          - date / episode number
+          - title (h4)
+          - short description (1–2 sentences)
+          - audio file: upload the .mp3 to /audio/podcast/ and set src
+            (or use the YouTube option shown in Episode 3)
+        Newest episode goes at the TOP.
+      -->
+
+      <article class="episode">
+        <div class="ep-meta">Episode 3 · [Date]</div>
+        <h4>[Episode title]</h4>
+        <p>[Short description: 1–2 sentences on what Fr Larry speaks about in this episode.]</p>
+        <audio controls preload="none" src="audio/podcast/episode-03.mp3"></audio>
+      </article>
+
+      <article class="episode">
+        <div class="ep-meta">Episode 2 · [Date]</div>
+        <h4>[Episode title]</h4>
+        <p>[Short description: 1–2 sentences on what Fr Larry speaks about in this episode.]</p>
+        <audio controls preload="none" src="audio/podcast/episode-02.mp3"></audio>
+      </article>
+
+      <article class="episode">
+        <div class="ep-meta">Episode 1 · [Date]</div>
+        <h4>[Episode title]</h4>
+        <p>[Short description: 1–2 sentences on what Fr Larry speaks about in this episode.]</p>
+        <!-- YouTube option instead of an mp3: replace VIDEO_ID with the ID from the
+             parish channel link (youtube.com/watch?v=VIDEO_ID) and delete the <audio> line -->
+        <!--
+        <div class="ep-video"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Fr Larry podcast episode" loading="lazy" allowfullscreen></iframe></div>
+        -->
+        <audio controls preload="none" src="audio/podcast/episode-01.mp3"></audio>
+      </article>
+
+      <a class="button" href="https://www.youtube.com/@STJOSEPHNANSANACATHOLICPARISH" target="_blank" rel="noopener">More on our YouTube channel →</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============ 2) VATICAN NEWS — paste after the News section ============ -->
+<section class="sand section" id="vatican">
+  <div class="vatican-head">
+    <img src="images/logo-st-joseph.png" alt="St. Joseph Catholic Parish emblem">
+    <div>
+      <h2 class="section-title" style="margin:0">From the Vatican</h2>
+      <div class="muted">Latest videos and news of Pope Leo XIV and the Holy See, updated automatically by Vatican News</div>
+    </div>
+  </div>
+
+  <div class="vatican-box">
+    <!-- Official Vatican News widget (generated at vaticannews.va/widget/embed.html) -->
+    <vaticannews-widget lang="en" fontSize="16"></vaticannews-widget>
+    <script src="https://www.vaticannews.va/widget.js"></script>
+  </div>
+
+  <div class="vatican-links">
+    <a href="https://www.vaticannews.va/en.html" target="_blank" rel="noopener">Vatican News →</a>
+    <a href="https://www.vatican.va/" target="_blank" rel="noopener">Vatican.va: the Pope's texts →</a>
+    <a href="https://www.vaticannews.va/en/podcast.html" target="_blank" rel="noopener">Vatican Radio →</a>
+  </div>
+</section>
