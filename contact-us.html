@@ -291,9 +291,8 @@
     }
 
     const formStatus = document.querySelector("#form-status");
-    const params = new URLSearchParams(window.location.search);
     if (params.get("contact") === "success") {
-      formStatus.textContent = "Thank you. Your message has been sent.";
+      formStatus.textContent = "Your message has been sent. The parish office will get back to you as soon as possible.";
     } else if (params.get("contact") === "error") {
       formStatus.textContent = "Sorry, we could not send your message. Please try again.";
     }
