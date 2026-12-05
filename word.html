@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Read and pray with the daily Scripture, saint's wisdom and reflection from Msgr. Dr. Lawrence L. Ssemusu at St. Joseph Catholic Parish, Nansana.">
+  <meta name="description" content="Listen to bilingual daily podcast reflections from Msgr. Dr. Lawrence L. Ssemusu and search past episodes by date, month, Scripture or saint.">
   <title>Word for the Day | St. Joseph Catholic Parish, Nansana</title>
   <link rel="icon" href="images/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +16,26 @@
     body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif}
     a{color:var(--navy)}
     .container{max-width:1200px;margin:0 auto;padding:0 24px}
+    .podcast-page{max-width:1200px;margin:0 auto;padding:40px 24px 24px}
+    .podcast-title{margin:0 0 24px;color:var(--navy);font:700 40px/1.1 "Cormorant Garamond",Georgia,serif}
+    .podcast-wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start}
+    .podcast-cover{position:sticky;top:20px;overflow:hidden;padding:0 22px 26px;border-radius:14px;background:var(--navy);color:#fff;text-align:center}
+    .podcast-cover .cover-banner{display:block;width:calc(100% + 44px);max-width:none;height:150px;margin:0 -22px;object-fit:cover}
+    .podcast-cover .cover-logo{position:relative;display:block;width:110px;height:110px;margin:-55px auto 0;border-radius:50%;object-fit:contain;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+    .podcast-cover h2{margin:16px 0 4px;color:#fff;font:700 26px/1.1 "Cormorant Garamond",Georgia,serif}
+    .podcast-cover .host{color:var(--gold-light);font-size:15px;font-weight:600}
+    .podcast-cover p{margin:12px 0 0;color:#d8dee8;font-size:15px}
+    .episode-list{display:grid;gap:16px}
+    .podcast-language-switch{display:flex;flex-wrap:wrap;gap:8px}
+    .podcast-language-button{padding:8px 16px;border:1px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font:700 15px "Source Sans 3",sans-serif;cursor:pointer}
+    .podcast-language-button[aria-pressed="true"]{background:var(--navy);color:#fff}
+    .podcast-language-button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .podcast-note{margin:0;color:var(--muted);font-size:14px}
+    .episode{padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;background:#fff}
+    .episode .ep-meta{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+    .episode h3{margin:4px 0 6px;color:var(--navy);font:700 22px/1.15 "Cormorant Garamond",Georgia,serif}
+    .episode p{margin:0;color:var(--ink)}
+    .episode audio{display:block;width:100%;margin-top:14px}
     .site-header{background:#fff;border-bottom:3px solid var(--gold)}
     .header-inner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 24px;padding-top:16px;padding-bottom:14px}
     .brand{grid-column:1/-1;display:flex;align-items:center;gap:14px;color:var(--navy);text-decoration:none}
@@ -31,41 +51,19 @@
     .eyebrow{color:var(--gold-light);font-size:14px;font-weight:700;letter-spacing:.14em}
     .banner h1{margin:10px 0 8px;font:700 56px/1.1 "Cormorant Garamond",Georgia,serif}
     .banner p{max-width:640px;margin:0 auto;color:#e4e8ef}
-    main{max-width:820px;margin:0 auto;padding:48px 24px 24px}
-    .reflection-card{padding:40px;border-radius:16px;background:#fff;box-shadow:0 6px 24px rgba(20,40,66,.08)}
-    .reflection-meta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;color:#6b5a1e;font-size:14px;font-weight:700;letter-spacing:.08em}
-    .reflection-meta .language{color:var(--muted);font-weight:400;letter-spacing:normal}
-    .reflection-card h2{margin:6px 0 24px;color:var(--navy);font:700 40px/1.15 "Cormorant Garamond",Georgia,serif}
-    .audio-player{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:12px;background:var(--sand)}
-    .play-button{display:grid;place-items:center;flex:none;width:56px;height:56px;border:0;border-radius:50%;background:var(--navy);color:#fff;font-size:20px}
-    .play-button:disabled{opacity:.55;cursor:not-allowed}
-    .audio-copy{flex:1;min-width:0}
-    .audio-progress{height:6px;margin:10px 0 6px;border-radius:3px;background:#ddd5c4}
-    .audio-note{color:var(--muted);font-size:13px}
-    blockquote{margin:32px 0 8px;padding:0;color:#1b1b1b;font:italic 27px/1.4 "Cormorant Garamond",Georgia,serif}
-    .scripture-reference{margin:0 0 32px;color:#6b5a1e;font-weight:700}
-    .saint-quote{margin-bottom:28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .saint-quote h3{margin:0 0 6px;color:var(--muted);font-size:13px;letter-spacing:.1em}
-    .saint-quote p{margin:0;font-style:italic}
-    .prayer{padding:24px;border-radius:12px;background:#eaf0f7}
-    .prayer h3{margin:0 0 8px;color:var(--navy);font-size:17px}
-    .prayer p{margin:0}
-    .signoff{margin:28px 0 0;color:var(--navy);font:600 24px/1.3 "Cormorant Garamond",Georgia,serif}
-    .share-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-    .share-actions a,.share-actions button{display:inline-block;padding:10px 18px;border:2px solid var(--navy);border-radius:8px;background:transparent;color:var(--navy);font:700 16px "Source Sans 3",sans-serif;text-decoration:none;cursor:pointer}
-    .share-actions .whatsapp{padding:12px 20px;background:var(--navy);color:#fff}
-    .copy-status{min-height:1.5em;margin:8px 0 0;color:var(--muted);font-size:14px}
-    .reflection-pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin:24px 0 0}
-    .reflection-pager a{font-weight:700;text-decoration:none}
-    .reflection-pager a:hover{text-decoration:underline}
+    .archive-heading>div{max-width:520px}
+    .archive-heading p{margin:8px 0 0}
     .archive{max-width:1200px;margin:0 auto;padding:40px 24px 72px}
     .archive-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
     .archive-heading h2{margin:0;color:var(--navy);font:700 36px/1.1 "Cormorant Garamond",Georgia,serif}
     .filters{display:flex;flex-wrap:wrap;gap:10px}
     .filters label{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:13px;font-weight:700}
     .filters select,.filters input{min-height:42px;padding:8px 10px;border:1px solid #bfb6a3;border-radius:6px;background:#fff;color:var(--ink);font:400 16px "Source Sans 3",sans-serif}
+    .filters button{min-height:42px;align-self:flex-end;padding:8px 18px;border:0;border-radius:6px;background:var(--navy);color:#fff;font:700 16px "Source Sans 3",sans-serif;cursor:pointer}
+    .filters button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     .reflection-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
     .archive-card{display:block;padding:20px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);text-decoration:none}
+    .archive-card[hidden]{display:none}
     .archive-card:hover{border-color:var(--navy);box-shadow:0 4px 16px rgba(20,40,66,.08)}
     .archive-date{color:#6b5a1e;font-size:13px;font-weight:700}
     .archive-title{margin:4px 0;color:var(--navy);font-weight:700}
@@ -86,6 +84,8 @@
       nav{display:none;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}
       nav.open{display:grid}
       nav a{padding:8px}
+      .podcast-wrap{grid-template-columns:1fr}
+      .podcast-cover{position:static}
       .footer-grid{grid-template-columns:repeat(2,1fr)}
     }
     @media(max-width:600px){
@@ -95,11 +95,9 @@
       nav{grid-template-columns:1fr}
       .banner{padding:44px 20px 40px}
       .banner h1{font-size:42px}
-      main{padding:32px 16px 20px}
-      .reflection-card{padding:24px}
-      .reflection-card h2{font-size:34px}
-      blockquote{font-size:24px}
-      .audio-player{padding:14px}
+      .podcast-page{padding:32px 16px 20px}
+      .podcast-title{font-size:34px}
+      .episode{padding:16px}
       .archive{padding:32px 16px 56px}
       .archive-heading h2{font-size:32px}
       .filters{width:100%}
@@ -139,52 +137,120 @@
   </section>
 
   <main>
-    <article class="reflection-card" id="today">
-      <div class="reflection-meta">
-        <span>SUNDAY 22 NOVEMBER 2026</span>
-        <span class="language">English · Luganda translation coming soon</span>
-      </div>
-      <h2>Solemnity of Christ the King</h2>
-      <div class="audio-player">
-        <button class="play-button" type="button" aria-label="Audio reflection not yet available" disabled>▶</button>
-        <div class="audio-copy">
-          <strong>Listen to Father’s reflection</strong>
-          <div class="audio-progress" aria-hidden="true"></div>
-          <div class="audio-note">Audio reflection will be added when the recording is available.</div>
+    <section class="podcast-page" id="podcast" aria-labelledby="podcast-heading">
+      <h2 class="podcast-title" id="podcast-heading">A Word from Fr Larry · Daily Podcast</h2>
+      <div class="podcast-wrap">
+        <aside class="podcast-cover">
+          <img class="cover-banner" src="images/church-front.jpg" alt="St. Joseph Catholic Church, Nansana">
+          <img class="cover-logo" src="images/logo-st-joseph.png" alt="St. Joseph Catholic Parish emblem">
+          <h2>A Word from Fr Larry</h2>
+          <div class="host">Msgr. Dr. Lawrence L. Ssemusu<br>Parish Priest</div>
+          <p>Short reflections on the Sunday readings, the seasons of the Church and daily Christian life, from our Parish Priest.</p>
+        </aside>
+        <div class="episode-list">
+          <div class="podcast-language-switch" role="group" aria-label="Podcast language">
+            <button class="podcast-language-button" type="button" data-podcast-language="en" aria-pressed="true">English</button>
+            <button class="podcast-language-button" type="button" data-podcast-language="lg" aria-pressed="false">Luganda</button>
+          </div>
+          <p class="podcast-note">Audio recordings will be added when available.</p>
+          <!-- Upload MP3s to audio/podcast/ and set the matching player's src, e.g. 2026-12-03-en.mp3. -->
+          <article class="episode" id="episode-2026-12-03">
+            <div lang="en" data-podcast-language-content="en">
+              <div class="ep-meta">Thursday 3 December 2026 · 1:29</div>
+              <h3>Build on the rock</h3>
+              <p>On the memorial of Saint Francis Xavier: whoever hears Jesus' words and acts on them builds a house on rock (Matthew 7:21, 24–27).</p>
+              <audio controls preload="none" aria-label="Audio message in English: Build on the rock"></audio>
+            </div>
+            <div lang="lg" data-podcast-language-content="lg" hidden>
+              <div class="ep-meta">Lwakuna, 3 Desemba 2026 · 1:29</div>
+              <h3>Zimba ku lwazi</h3>
+              <p>Ku lunaku lwa Mutukuvu Francis Xavier: buli awulira ebigambo bya Yesu n'abikolerako azimba ennyumba ku lwazi (Matayo 7:21, 24–27).</p>
+              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Zimba ku lwazi"></audio>
+            </div>
+          </article>
+          <article class="episode" id="episode-2026-12-02">
+            <div lang="en" data-podcast-language-content="en">
+              <div class="ep-meta">Wednesday 2 December 2026 · 1:15</div>
+              <h3>Jesus feeds the crowd</h3>
+              <p>Jesus heals the sick and feeds the hungry crowd with seven loaves (Matthew 15:29–37).</p>
+              <audio controls preload="none" aria-label="Audio message in English: Jesus feeds the crowd"></audio>
+            </div>
+            <div lang="lg" data-podcast-language-content="lg" hidden>
+              <div class="ep-meta">Lwakusatu, 2 Desemba 2026 · 1:15</div>
+              <h3>Yesu aliisa ekibiina</h3>
+              <p>Yesu awonya abalwadde n'aliisa ekibiina ekyali kirumwa enjala n'emigaati musanvu (Matayo 15:29–37).</p>
+              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Yesu aliisa ekibiina"></audio>
+            </div>
+          </article>
+          <article class="episode" id="episode-2026-12-01">
+            <div lang="en" data-podcast-language-content="en">
+              <div class="ep-meta">Tuesday 1 December 2026 · 1:14</div>
+              <h3>Revealed to the little ones</h3>
+              <p>Jesus rejoices that the Father reveals himself to the humble and the childlike (Luke 10:21–24).</p>
+              <audio controls preload="none" aria-label="Audio message in English: Revealed to the little ones"></audio>
+            </div>
+            <div lang="lg" data-podcast-language-content="lg" hidden>
+              <div class="ep-meta">Lwakubiri, 1 Desemba 2026 · 1:14</div>
+              <h3>Kibikkulirwa abato</h3>
+              <p>Yesu asanyuka nti Kitaffe yeebikkulira abeetoowaze n'abali ng'abaana abato (Lukka 10:21–24).</p>
+              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Kibikkulirwa abato"></audio>
+            </div>
+          </article>
+          <article class="episode" id="episode-2026-11-30">
+            <div lang="en" data-podcast-language-content="en">
+              <div class="ep-meta">Monday 30 November 2026 · 1:05</div>
+              <h3>Saint Andrew: fishers of people</h3>
+              <p>On the feast of Saint Andrew, Jesus calls the first disciples to follow him and become fishers of people (Matthew 4:18–22).</p>
+              <audio controls preload="none" aria-label="Audio message in English: Saint Andrew, fishers of people"></audio>
+            </div>
+            <div lang="lg" data-podcast-language-content="lg" hidden>
+              <div class="ep-meta">Bbalaza, 30 Novemba 2026 · 1:05</div>
+              <h3>Mutukuvu Andereya: abavubi b'abantu</h3>
+              <p>Ku mbaga ya Mutukuvu Andereya, Yesu ayita abayigirizwa abasooka okumugoberera babe abavubi b'abantu (Matayo 4:18–22).</p>
+              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Mutukuvu Andereya"></audio>
+            </div>
+          </article>
+          <article class="episode" id="episode-2026-11-29">
+            <div lang="en" data-podcast-language-content="en">
+              <div class="ep-meta">Sunday 29 November 2026 · 1:23</div>
+              <h3>Advent begins: stay awake</h3>
+              <p>The First Sunday of Advent: be watchful and alert, for you do not know when the Lord is coming (Mark 13:33–37).</p>
+              <audio controls preload="none" aria-label="Audio message in English: Advent begins, stay awake"></audio>
+            </div>
+            <div lang="lg" data-podcast-language-content="lg" hidden>
+              <div class="ep-meta">Ssande, 29 Novemba 2026 · 1:23</div>
+              <h3>Amatuuka gatandise: mutunule</h3>
+              <p>Ssande Esooka ey'Amatuuka: mutunule era mweteeketeeke, kubanga temumanyi Mukama w'alijjira (Makko 13:33–37).</p>
+              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Amatuuka gatandise"></audio>
+            </div>
+          </article>
+          <article class="episode" id="episode-2026-11-28">
+            <div lang="en" data-podcast-language-content="en">
+              <div class="ep-meta">Saturday 28 November 2026 · 1:22</div>
+              <h3>Be vigilant</h3>
+              <p>On the last day of the Church's year: be vigilant at all times and pray (Luke 21:34–36).</p>
+              <audio controls preload="none" aria-label="Audio message in English: Be vigilant"></audio>
+            </div>
+            <div lang="lg" data-podcast-language-content="lg" hidden>
+              <div class="ep-meta">Lwamukaaga, 28 Novemba 2026 · 1:22</div>
+              <h3>Mutunule</h3>
+              <p>Ku lunaku olusembayo olw'omwaka gw'Ekkanisa: mutunule ebiseera byonna era musabe (Lukka 21:34–36).</p>
+              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Mutunule"></audio>
+            </div>
+          </article>
         </div>
       </div>
-      <blockquote>“Then the King will say to those at his right hand, ‘Come, O blessed of my Father, inherit the kingdom prepared for you from the foundation of the world; for I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me.’”</blockquote>
-      <p class="scripture-reference">Matthew 25:34–36</p>
-      <section class="saint-quote" aria-labelledby="saint-quote-heading">
-        <h3 id="saint-quote-heading">ST. AUGUSTINE SAID</h3>
-        <p>“What does love look like? It has the hands to help others. It has the feet to hasten to the poor and needy. It has eyes to see misery and want. It has the ears to hear the sighs and sorrows of men.”</p>
-      </section>
-      <section class="prayer" aria-labelledby="prayer-heading">
-        <h3 id="prayer-heading">Let us pray</h3>
-        <p>Lord Jesus, to enter into your Kingdom we must show love to the needy and come to the plight of the one who has no way out. Lord, give us the grace never to miss the opportunity. Amen.</p>
-      </section>
-      <p class="signoff">“Let your light shine!” Be blessed. Larry.</p>
-      <div class="share-actions">
-        <a class="whatsapp" href="https://wa.me/?text=Word%20for%20the%20Day%20from%20St.%20Joseph%20Nansana%3A%20https%3A%2F%2Fstjosephnansanacatholicparish.org%2Fword.html" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
-        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fstjosephnansanacatholicparish.org%2Fword.html" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <button id="copy-link" type="button">Copy link</button>
-      </div>
-      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-    </article>
-    <div class="reflection-pager">
-      <a href="#previous-reflection">← Saturday 21 November · Presentation of the BVM</a>
-      <a href="#today">Latest reflection →</a>
-    </div>
-  </main>
-
+    </section>
   <section class="archive" aria-labelledby="archive-heading">
     <div class="archive-heading">
-      <h2 id="archive-heading">Past reflections</h2>
+      <div>
+        <h2 id="archive-heading">Past reflections</h2>
+        <p class="archive-detail" id="archive-summary" role="status" aria-live="polite">Showing the five newest reflections. Apply filters to view older episodes.</p>
+      </div>
       <form class="filters" id="reflection-filters">
         <label>Month
           <select id="month-filter" aria-label="Filter reflections by month">
             <option value="all">All months</option>
-            <option value="2026-11">November 2026</option>
           </select>
         </label>
         <label>Show
@@ -193,21 +259,20 @@
             <option value="sunday">Sunday homilies</option>
           </select>
         </label>
-        <label>Search
-          <input id="reflection-search" type="search" placeholder="Bible book or saint" aria-label="Search past reflections">
+        <label>From date
+          <input id="from-date" type="date" aria-label="Filter reflections from this date">
         </label>
+        <label>To date
+          <input id="to-date" type="date" aria-label="Filter reflections through this date">
+        </label>
+        <button type="submit">Apply filters</button>
       </form>
     </div>
     <div class="reflection-list" id="reflection-list">
-      <a class="archive-card" id="previous-reflection" href="#today" data-month="2026-11" data-type="daily" data-search="presentation blessed virgin mary psalm 144 padre pio">
-        <div class="archive-date">SAT 21 NOV 2026</div>
-        <div class="archive-title">Memorial of the Presentation of the Blessed Virgin Mary</div>
-        <div class="archive-detail">Psalm 144:1–2, 9 · St. Padre Pio</div>
-        <div class="archive-link">Listen · Read</div>
-      </a>
-      <p class="no-results" id="no-results" hidden>No past reflections match these filters.</p>
+      <p class="no-results" id="no-results" role="status" aria-live="polite" hidden>No past reflections match these filters.</p>
     </div>
   </section>
+  </main>
 
   <footer>
     <div class="container">
@@ -225,39 +290,183 @@
     const nav=document.querySelector("#main-nav");
     menuButton.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));});
 
-    const archiveCards=Array.from(document.querySelectorAll(".archive-card"));
+    const podcastLanguageButtons=Array.from(document.querySelectorAll("#podcast [data-podcast-language]"));
+    const podcastLanguageContent=Array.from(document.querySelectorAll("#podcast [data-podcast-language-content]"));
+    const archiveLanguageContent=[];
+    let activeLanguage="en";
+    function setContentLanguage(language){
+      activeLanguage=language;
+      podcastLanguageButtons.forEach(item=>item.setAttribute("aria-pressed",String(item.dataset.podcastLanguage===language)));
+      podcastLanguageContent.forEach(content=>{
+        content.hidden=content.dataset.podcastLanguageContent!==language;
+      });
+      archiveLanguageContent.forEach(content=>{
+        content.hidden=content.dataset.archiveLanguage!==language;
+      });
+    }
+    podcastLanguageButtons.forEach(button=>{
+      button.addEventListener("click",()=>{
+        setContentLanguage(button.dataset.podcastLanguage);
+      });
+    });
+
+    const reflectionData=[
+      ["2026-12-03","THU 3 DEC 2026","Build on the rock","Zimba ku lwazi","1:29","daily"],
+      ["2026-12-02","WED 2 DEC 2026","Jesus feeds the crowd","Yesu aliisa ekibiina","1:15","daily"],
+      ["2026-12-01","TUE 1 DEC 2026","Revealed to the little ones","Kibikkulirwa abato","1:14","daily"],
+      ["2026-11-30","MON 30 NOV 2026","Saint Andrew: fishers of people","Mutukuvu Andereya: abavubi b'abantu","1:05","daily"],
+      ["2026-11-29","SUN 29 NOV 2026","Advent begins: stay awake","Amatuuka gatandise: mutunule","1:23","sunday"],
+      ["2026-11-28","SAT 28 NOV 2026","Be vigilant","Mutunule","1:22","daily"],
+      ["2026-11-27","FRI 27 NOV 2026","My words will not pass away","Ebigambo byange tebiriggwaawo","1:34","daily"],
+      ["2026-11-26","THU 26 NOV 2026","Lift up your heads","Muyimuse emitwe gyammwe","1:24","daily"],
+      ["2026-11-25","WED 25 NOV 2026","Persevere","Mugumiikirize","1:16","daily"],
+      ["2026-11-24","TUE 24 NOV 2026","Do not be led astray","Temukyamizibwa","1:27","daily"],
+      ["2026-11-23","MON 23 NOV 2026","The widow's offering","Ekirabo kya nnamwandu","1:47","daily"],
+      ["2026-11-22","SUN 22 NOV 2026","Christ the King","Kristu Kabaka","1:26","sunday"],
+      ["2026-11-21","SAT 21 NOV 2026","The God of the living","Katonda w'abalamu","1:33","daily"],
+      ["2026-11-20","FRI 20 NOV 2026","A house of prayer","Ennyumba y'okusaba","1:31","daily"],
+      ["2026-11-18","WED 18 NOV 2026","Faithful with God's gifts","Obwesigwa mu birabo bya Katonda","1:23","daily"],
+      ["2026-11-17","TUE 17 NOV 2026","Zacchaeus, come down","Zakayo, kka wansi","1:33","daily"],
+      ["2026-11-16","MON 16 NOV 2026","Lord, let me see","Mukama, nzibula amaaso","1:28","daily"],
+      ["2026-11-15","SUN 15 NOV 2026","Putting our talents to work","Okukozesa ebitone byaffe","1:31","sunday"],
+      ["2026-11-14","SAT 14 NOV 2026","Pray always","Musabenga bulijjo","1:25","daily"],
+      ["2026-11-12","THU 12 NOV 2026","The Kingdom is among you","Obwakabaka buli wakati mu mmwe","1:41","daily"],
+      ["2026-11-10","TUE 10 NOV 2026","Humble servants","Abaddu abeetoowaze","1:32","daily"],
+      ["2026-11-09","MON 9 NOV 2026","Dedication of the Lateran Basilica","Okutukuzibwa kwa Basilika ya Laterano","1:53","daily"],
+      ["2026-11-08","SUN 8 NOV 2026","Keep your lamps ready","Mukuume ettaala zammwe nga zeetegefu","1:43","sunday"],
+      ["2026-11-07","SAT 7 NOV 2026","God or money","Katonda oba ssente","1:25","daily"],
+      ["2026-11-06","FRI 6 NOV 2026","Wise with what we are given","Amagezi mu bye twaweebwa","1:29","daily"],
+      ["2026-11-04","WED 4 NOV 2026","The cost of discipleship","Omuwendo gw'okugoberera Yesu","1:35","daily"],
+      ["2026-11-03","TUE 3 NOV 2026","Come to the banquet","Mujje ku mbaga","1:36","daily"],
+      ["2026-11-02","MON 2 NOV 2026","Praying for the faithful departed","Okusabira abaafa","1:24","daily"],
+      ["2026-11-01","SUN 1 NOV 2026","All Saints: the path to holiness","Abatukuvu Bonna: ekkubo ly'obutukuvu","1:26","sunday"],
+      ["2026-10-31","SAT 31 OCT 2026","Take the lowest place","Tuula mu kifo ekisembayo","1:40","daily"],
+      ["2026-10-30","FRI 30 OCT 2026","Mercy comes first","Okusaasira kwe kusooka","1:29","daily"],
+      ["2026-10-29","THU 29 OCT 2026","Gathered under God's wings","Okukuŋŋaanyizibwa wansi w'ebiwaawaatiro","1:46","daily"],
+      ["2026-10-28","WED 28 OCT 2026","Saints Simon and Jude, Apostles","Abatukuvu Simooni ne Yuda, Abatume","1:34","daily"],
+      ["2026-10-27","TUE 27 OCT 2026","The mustard seed and the yeast","Akasigo ka kalidaali n'ekizimbulukusa","1:16","daily"],
+      ["2026-10-26","MON 26 OCT 2026","Set free on the Sabbath","Okusumululwa ku Ssabbiiti","1:06","daily"],
+      ["2026-10-25","SUN 25 OCT 2026","The greatest commandment","Etteeka erisinga obukulu","1:22","sunday"],
+      ["2026-10-24","SAT 24 OCT 2026","Another year for the fig tree","Omutiini gwongezebwa omwaka","1:24","daily"],
+      ["2026-10-22","THU 22 OCT 2026","Fire on the earth","Omuliro ku nsi","1:26","daily"],
+      ["2026-10-21","WED 21 OCT 2026","Much given, much required","Eyaweebwa ebingi alisabibwa bingi","1:15","daily"],
+      ["2026-10-20","TUE 20 OCT 2026","Ready, with lamps burning","Okweteekateeka, ettaala nga zaaka","1:20","daily"],
+      ["2026-10-19","MON 19 OCT 2026","Rich in what matters to God","Okugaggawala mu maaso ga Katonda","1:24","daily"],
+      ["2026-10-18","SUN 18 OCT 2026","Give to God what belongs to God","Muwe Katonda ebya Katonda","1:38","sunday"],
+      ["2026-10-16","FRI 16 OCT 2026","Do not be afraid","Temutya","1:21","daily"],
+      ["2026-10-15","THU 15 OCT 2026","The key of knowledge","Ekisumuluzo ky'okumanya","1:15","daily"],
+      ["2026-10-14","WED 14 OCT 2026","Justice and the love of God","Obwenkanya n'okwagala Katonda","1:17","daily"],
+      ["2026-10-13","TUE 13 OCT 2026","Clean on the inside","Okuba abayonjo munda","1:36","daily"],
+      ["2026-10-12","MON 12 OCT 2026","The sign of Jonah","Akabonero ka Yona","1:20","daily"],
+      ["2026-10-11","SUN 11 OCT 2026","Invited to the wedding feast","Twayitibwa ku mbaga","1:35","sunday"],
+      ["2026-10-10","SAT 10 OCT 2026","Hearing and keeping God's word","Okuwulira n'okukwata ekigambo kya Katonda","1:15","daily"]
+    ];
+    const monthNames=["January","February","March","April","May","June","July","August","September","October","November","December"];
     const monthFilter=document.querySelector("#month-filter");
     const typeFilter=document.querySelector("#type-filter");
-    const searchInput=document.querySelector("#reflection-search");
+    const fromDateFilter=document.querySelector("#from-date");
+    const toDateFilter=document.querySelector("#to-date");
+    const reflectionList=document.querySelector("#reflection-list");
     const noResults=document.querySelector("#no-results");
+    const archiveSummary=document.querySelector("#archive-summary");
+    const archiveCards=[];
+    const featuredEpisodes=new Set(["2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-28"]);
+    const lugandaWeekdays=["Ssande","Bbalaza","Lwakubiri","Lwakusatu","Lwakuna","Lwakutaano","Lwamukaaga"];
+    const lugandaMonths={"10":"Okitobba","11":"Novemba","12":"Desemba"};
+    function formatLugandaDate(isoDate){
+      const [year,month,day]=isoDate.split("-").map(Number);
+      const weekday=new Date(Date.UTC(year,month-1,day)).getUTCDay();
+      return `${lugandaWeekdays[weekday]}, ${day} ${lugandaMonths[String(month).padStart(2,"0")]} ${year}`;
+    }
+    const months=Array.from(new Set(reflectionData.map(reflection=>reflection[0].slice(0,7))));
+    months.forEach(month=>{
+      const [year,number]=month.split("-");
+      const option=document.createElement("option");
+      option.value=month;
+      option.textContent=`${monthNames[Number(number)-1]} ${year}`;
+      monthFilter.appendChild(option);
+    });
+    reflectionData.forEach(([date,label,titleEn,titleLg,duration,type])=>{
+      const card=document.createElement(featuredEpisodes.has(date)?"a":"article");
+      card.className="archive-card";
+      if(featuredEpisodes.has(date))card.href=`#episode-${date}`;
+      card.dataset.date=date;
+      card.dataset.month=date.slice(0,7);
+      card.dataset.type=type;
+      const dateElement=document.createElement("div");
+      dateElement.className="archive-date";
+      const dateEnglish=document.createElement("span");
+      dateEnglish.lang="en";
+      dateEnglish.dataset.archiveLanguage="en";
+      dateEnglish.textContent=label;
+      dateEnglish.hidden=activeLanguage!=="en";
+      const dateLuganda=document.createElement("span");
+      dateLuganda.lang="lg";
+      dateLuganda.dataset.archiveLanguage="lg";
+      dateLuganda.textContent=formatLugandaDate(date);
+      dateLuganda.hidden=activeLanguage!=="lg";
+      dateElement.appendChild(dateEnglish);
+      dateElement.appendChild(dateLuganda);
+      archiveLanguageContent.push(dateEnglish,dateLuganda);
+      const titleElement=document.createElement("div");
+      titleElement.className="archive-title";
+      const titleEnglish=document.createElement("span");
+      titleEnglish.lang="en";
+      titleEnglish.dataset.archiveLanguage="en";
+      titleEnglish.textContent=titleEn;
+      titleEnglish.hidden=activeLanguage!=="en";
+      const titleLuganda=document.createElement("span");
+      titleLuganda.lang="lg";
+      titleLuganda.dataset.archiveLanguage="lg";
+      titleLuganda.textContent=titleLg;
+      titleLuganda.hidden=activeLanguage!=="lg";
+      titleElement.appendChild(titleEnglish);
+      titleElement.appendChild(titleLuganda);
+      archiveLanguageContent.push(titleEnglish,titleLuganda);
+      const detailElement=document.createElement("div");
+      detailElement.className="archive-detail";
+      detailElement.textContent=duration;
+      card.appendChild(dateElement);
+      card.appendChild(titleElement);
+      card.appendChild(detailElement);
+      reflectionList.insertBefore(card,noResults);
+      archiveCards.push(card);
+    });
     function filterReflections(){
       const month=monthFilter.value;
       const type=typeFilter.value;
-      const query=searchInput.value.trim().toLowerCase();
+      const fromDate=fromDateFilter.value;
+      const toDate=toDateFilter.value;
+      const hasActiveFilters=month!=="all"||type!=="all"||Boolean(fromDate)||Boolean(toDate);
+      const invalidDateRange=Boolean(fromDate&&toDate&&fromDate>toDate);
+      let matchingCount=0;
       let visibleCount=0;
-      archiveCards.forEach(card=>{
+      archiveCards.forEach((card,index)=>{
         const matchesMonth=month==="all"||card.dataset.month===month;
         const matchesType=type==="all"||card.dataset.type===type;
-        const matchesSearch=!query||card.dataset.search.includes(query);
-        const visible=matchesMonth&&matchesType&&matchesSearch;
+        const matchesFromDate=!fromDate||card.dataset.date>=fromDate;
+        const matchesToDate=!toDate||card.dataset.date<=toDate;
+        const matches=matchesMonth&&matchesType&&matchesFromDate&&matchesToDate;
+        if(matches)matchingCount++;
+        const visible=!invalidDateRange&&matches&&(hasActiveFilters||index<5);
         card.hidden=!visible;
         if(visible)visibleCount++;
       });
+      noResults.textContent=invalidDateRange
+        ?"The start date must be on or before the end date."
+        :"No past reflections match these filters.";
       noResults.hidden=visibleCount>0;
+      archiveSummary.textContent=invalidDateRange
+        ?"Correct the date range to view reflections."
+        :hasActiveFilters
+          ?`Showing ${visibleCount} of ${matchingCount} matching reflections.`
+          :`Showing the latest ${visibleCount} of ${archiveCards.length} reflections. Apply filters to view older episodes.`;
     }
-    monthFilter.addEventListener("change",filterReflections);
-    typeFilter.addEventListener("change",filterReflections);
-    searchInput.addEventListener("input",filterReflections);
-
-    document.querySelector("#copy-link").addEventListener("click",async()=>{
-      const status=document.querySelector("#copy-status");
-      try{
-        await navigator.clipboard.writeText(window.location.href);
-        status.textContent="Link copied.";
-      }catch(error){
-        status.textContent="Could not copy the link. Copy the page address from your browser.";
-      }
+    document.querySelector("#reflection-filters").addEventListener("submit",event=>{
+      event.preventDefault();
+      filterReflections();
     });
+    filterReflections();
   </script>
 </body>
 </html>
