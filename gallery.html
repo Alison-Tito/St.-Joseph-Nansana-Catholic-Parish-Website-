@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore images celebrating worship, prayer and community at St. Joseph Catholic Parish, Nansana.">
+  <title>Gallery | St. Joseph Catholic Parish, Nansana</title>
+  <link rel="icon" type="image/png" href="images/logo-st-joseph.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#1f3a5f;--deep:#142842;--gold:#c9a227;--gold-light:#e8c964;--cream:#faf7f0;--sand:#efe9dc;--ink:#222;--muted:#5a5346;--line:#e2dacb}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif}
+    img{display:block;max-width:100%}
+    a{color:var(--navy)}
+    h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;text-transform:capitalize}
+    .container{max-width:1200px;margin:0 auto;padding:0 24px}
+    .utility{background:var(--deep);color:#fff;font-size:14px}
+    .utility .container{min-height:40px;display:flex;align-items:center;justify-content:space-between;gap:12px 24px}
+    .utility-links{display:flex;gap:16px}
+    .utility a{color:#fff;text-decoration:none}
+    .site-header{position:relative;z-index:10;background:#fff;border-bottom:3px solid var(--gold)}
+    .header-inner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 28px;padding-top:12px;padding-bottom:12px}
+    .brand{grid-column:1/-1;display:flex;align-items:center;gap:14px;color:var(--navy);text-decoration:none}
+    .brand img{width:60px;height:60px;object-fit:contain}
+    .brand-name{font:700 25px/1.1 "Cormorant Garamond",Georgia,serif}
+    .brand-location{display:block;margin-top:3px;color:var(--muted);font-size:12px;letter-spacing:.08em}
+    .main-nav{grid-column:1/-1;display:flex;align-items:center;gap:5px 14px;white-space:nowrap}
+    .main-nav a{padding:8px 0;color:var(--ink);font-size:14px;font-weight:700;text-decoration:none}
+    .main-nav a:hover,.main-nav a.active{color:var(--navy)}
+    .main-nav a.active{border-bottom:2px solid var(--gold)}
+    .main-nav .give{padding:9px 18px;border-radius:999px;background:var(--gold);color:#1b1b1b}
+    .menu-button{display:none;grid-column:2;grid-row:1;border:0;border-radius:8px;background:var(--navy);color:#fff;padding:10px 14px;font:700 15px "Source Sans 3",sans-serif}
+    .hero{min-height:330px;display:flex;align-items:flex-end;background:linear-gradient(0deg,rgba(20,40,66,.94),rgba(20,40,66,.28)),url("images/church%20interior%202.jpeg") center 48%/cover no-repeat;color:#fff}
+    .hero-inner{width:100%;max-width:1200px;margin:0 auto;padding:58px 24px}
+    .eyebrow{color:var(--gold-light);font-size:14px;font-weight:700;letter-spacing:.12em}
+    h1{margin:8px 0 10px;font-size:56px}
+    .hero p{max-width:720px;margin:0;font-size:19px}
+    main>section{max-width:1200px;margin:0 auto;padding:44px 24px}
+    .section-heading{margin-bottom:22px}
+    .section-heading .eyebrow{color:#6b5a1e}
+    .section-heading h2{margin:6px 0 8px;color:var(--navy);font-size:40px}
+    .section-heading p{max-width:850px;margin:0;color:var(--muted)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(64px,7vw,88px);gap:12px}
+    .gallery-item{position:relative;grid-column:span 4;grid-row:span 3;min-width:0;overflow:hidden;margin:0;background:var(--sand)}
+    .gallery-item--feature{grid-column:span 8;grid-row:span 4}
+    .gallery-item--tall{grid-row:span 4}
+    .gallery-item--wide{grid-column:span 6}
+    .gallery-item a{position:absolute;inset:0;display:block;overflow:hidden}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+    .gallery-item a:hover img,.gallery-item a:focus-visible img{transform:scale(1.035)}
+    .gallery-item:after{position:absolute;inset:45% 0 0;content:"";pointer-events:none;background:linear-gradient(transparent,rgba(10,20,34,.72))}
+    .gallery-item figcaption{position:absolute;z-index:1;right:16px;bottom:14px;left:16px;color:#fff;font-size:18px;font-weight:700;line-height:1.2;text-shadow:0 1px 5px rgba(0,0,0,.4);pointer-events:none}
+    .gallery-item--logo{display:grid;place-items:center;background:var(--sand)}
+    .gallery-item--logo:after{content:none}
+    .gallery-item--logo a{position:static;width:100%;height:100%;display:grid;place-items:center;padding:24px}
+    .gallery-item--logo img{width:100%;height:100%;object-fit:contain;transition:transform .35s ease}
+    .gallery-item--logo figcaption{color:var(--navy);text-align:center;text-shadow:none}
+    footer{padding:50px 24px 22px;background:var(--deep);color:#e4e8ef}
+    .footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+    footer h2,footer h3{margin:0 0 10px;color:var(--gold-light);font-family:"Source Sans 3",sans-serif;font-size:16px}
+    footer p{margin:5px 0}
+    footer a{color:#fff}
+    .footer-links{display:flex;flex-direction:column;gap:6px}
+    .footer-bottom{max-width:1200px;margin:34px auto 0;padding-top:16px;border-top:1px solid #2e4a70;font-size:14px}
+    @media(max-width:1100px){.main-nav{gap:4px 9px}.main-nav a{font-size:13px}.main-nav .give{padding-right:14px;padding-left:14px}}
+    @media(max-width:1000px){
+      .brand{grid-column:1;grid-row:1}
+      .menu-button{display:block}
+      .main-nav{display:none;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}
+      .main-nav.open{display:grid}
+      .main-nav a{padding:8px;font-size:15px}
+      .main-nav .give{padding:8px}
+      .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(70px,12vw,100px)}
+      .gallery-item--feature{grid-column:span 6;grid-row:span 3}
+      .gallery-item--tall{grid-column:span 3;grid-row:span 3}
+      .gallery-item--wide{grid-column:span 6}
+      .footer-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:600px){
+      .container{padding-right:16px;padding-left:16px}
+      .brand img{width:50px;height:50px}
+      .brand-name{font-size:19px}
+      .brand-location{font-size:10px}
+      .main-nav{grid-template-columns:1fr}
+      .hero-inner{padding:40px 16px}
+      h1{font-size:42px}
+      .hero p{font-size:17px}
+      main>section{padding:34px 16px}
+      .section-heading h2{font-size:34px}
+      .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(100px,34vw,170px);gap:10px}
+      .gallery-item{grid-column:span 1;grid-row:span 2}
+      .gallery-item--feature,.gallery-item--tall,.gallery-item--wide,.gallery-item--logo{grid-column:span 2;grid-row:span 2}
+      .gallery-item figcaption{right:12px;bottom:11px;left:12px;font-size:16px}
+      .footer-grid{grid-template-columns:1fr}
+    }
+    @media(max-width:380px){.gallery-grid{grid-template-columns:1fr}.gallery-item,.gallery-item--feature,.gallery-item--tall,.gallery-item--wide,.gallery-item--logo{grid-column:span 1;grid-row:span 2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery-item img{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="utility">
+    <div class="container">
+      <span>Nansana · Archdiocese of Kampala</span>
+      <div class="utility-links">
+        <a href="tel:+256772498274">Call 0772 498274</a>
+        <a href="mailto:info@stjosephnansanacatholicparish.org">Email the parish</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="St. Joseph Catholic Parish home">
+        <img src="images/logo-st-joseph.png" alt="">
+        <span><span class="brand-name">St. Joseph Catholic Parish</span><span class="brand-location">NANSANA · ARCHDIOCESE OF KAMPALA</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="mass.html">Mass &amp; Sacraments</a>
+        <a href="word.html">Word for the Day</a>
+        <a href="bulletin.html">Sunday Bulletin</a>
+        <a href="parish-life.html">Parish Life</a>
+        <a href="news.html">News &amp; Media</a>
+        <a class="active" href="gallery.html" aria-current="page">Gallery</a>
+        <a href="contact-us.html">Contact</a>
+        <a class="give" href="give.html">Give</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-inner">
+        <div class="eyebrow">FAITH · WORSHIP · COMMUNITY</div>
+        <h1 id="page-title">Parish Gallery</h1>
+        <p>Moments of prayer, worship and faith from the Church community.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="gallery-heading">
+      <div class="section-heading">
+        <div class="eyebrow">A COMMUNITY OF FAITH</div>
+        <h2 id="gallery-heading">In pictures</h2>
+        <p>Explore the spaces and details of St. Joseph Catholic Parish, Nansana. Select a photograph to view it at full size.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-item--feature">
+          <a href="images/church%20interior%202.jpeg" target="_blank" rel="noopener"><img src="images/church%20interior%202.jpeg" alt="Wide view of the parish church interior and stained-glass windows" loading="lazy"></a>
+          <figcaption>Inside St. Joseph Church</figcaption>
+        </figure>
+        <figure class="gallery-item gallery-item--tall">
+          <a href="images/church%20exterior%201.jpeg" target="_blank" rel="noopener"><img src="images/church%20exterior%201.jpeg" alt="Exterior of St. Joseph Catholic Parish" loading="lazy"></a>
+          <figcaption>The parish church</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/church%20interior%203.jpeg" target="_blank" rel="noopener"><img src="images/church%20interior%203.jpeg" alt="Sanctuary, altar and stained-glass windows inside the church" loading="lazy"></a>
+          <figcaption>Sanctuary and stained glass</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/church%20interior%204.jpeg" target="_blank" rel="noopener"><img src="images/church%20interior%204.jpeg" alt="View toward the sanctuary inside St. Joseph Church" loading="lazy"></a>
+          <figcaption>A place for prayer</figcaption>
+        </figure>
+        <figure class="gallery-item gallery-item--tall">
+          <a href="images/church%20exterior%202.jpeg" target="_blank" rel="noopener"><img src="images/church%20exterior%202.jpeg" alt="Wide exterior view of St. Joseph Catholic Parish" loading="lazy"></a>
+          <figcaption>Welcome to St. Joseph</figcaption>
+        </figure>
+        <figure class="gallery-item gallery-item--wide">
+          <a href="images/church%20interior%201.jpeg" target="_blank" rel="noopener"><img src="images/church%20interior%201.jpeg" alt="View across the pews toward the parish sanctuary" loading="lazy"></a>
+          <figcaption>Gathered in worship</figcaption>
+        </figure>
+       
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h2>St. Joseph Catholic Parish</h2><p>Kampala-Hoima Road, Nansana</p><p>P.O. Box 24304, Nansana</p><p>Archdiocese of Kampala</p></div>
+      <div><h3>Contact</h3><p>Phone: <a href="tel:+256772498274">0772 498274</a></p><p>Email: <a href="mailto:info@stjosephnansanacatholicparish.org">info@stjosephnansanacatholicparish.org</a></p><p><a href="contact-us.html">Contact form</a></p></div>
+      <div><h3>Quick links</h3><div class="footer-links"><a href="index.html">Home</a><a href="mass.html">Mass &amp; Sacraments</a><a href="parish-life.html">Parish Life</a><a href="news.html">News &amp; Media</a></div></div>
+    </div>
+    <div class="footer-bottom">St. Joseph Catholic Parish, Nansana</div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const mainNav = document.querySelector("#main-nav");
+    menuButton.addEventListener("click", () => {
+      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isExpanded));
+      mainNav.classList.toggle("open", !isExpanded);
+    });
+  </script>
+</body>
+</html>
