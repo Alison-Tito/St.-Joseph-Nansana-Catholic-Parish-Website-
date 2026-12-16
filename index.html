@@ -184,7 +184,7 @@
 
     .hero {
       min-height: 600px;
-      background: #142842 url("images/church%203.jpg") center 58%/cover no-repeat;
+      background: #142842 url("images/St.Joseph%20Nasana.jpeg") center 58%/cover no-repeat;
       display: flex;
       align-items: flex-end;
       position: relative
@@ -346,6 +346,37 @@
       background: var(--deep);
       border-radius: 12px;
       padding: 24px
+    }
+
+    .reflection-audio-stack {
+      display: grid;
+      gap: 16px
+    }
+
+    .reflection-audio-stack .audio-card {
+      padding: 18px
+    }
+
+    .reflection-audio-stack .eyebrow {
+      color: var(--gold-light);
+      margin-bottom: 6px
+    }
+
+    .reflection-audio-stack h3 {
+      margin: 0 0 8px;
+      color: #fff;
+      font-size: 21px
+    }
+
+    .reflection-audio-stack p {
+      margin: 0 0 12px;
+      color: #d8dee8;
+      font-size: 15px
+    }
+
+    .reflection-audio-stack audio {
+      display: block;
+      width: 100%
     }
 
     .audio-card a {
@@ -1134,9 +1165,8 @@
       <div class="hero-content">
         <div class="inner">
           <div class="eyebrow">WELCOME HOME</div>
-          <h1>Welcome1 to St. Joseph Catholic Parish, Nansana</h1>
-          <p>A family of faith in the Archdiocese of Kampala  “As pilgrims, let us walk together, listening to each
-            other.”</p>
+          <h1>Welcome to St. Joseph Catholic Parish, Nansana</h1>
+          <p>With St.Joseph We pray, Work,Serve and walk together</p>
           <div class="actions">
             <a class="button button-gold" href="mass.html">See Mass times</a>
             <a class="button button-white" href="#word">Today’s Word</a>
@@ -1184,87 +1214,30 @@
     <section class="section reflection-wrap" id="word">
       <div class="reflection">
         <div>
-          <div class="eyebrow">WORD FOR THE DAY · SUNDAY 22 NOVEMBER</div>
-          <div class="muted" style="color:#d8dee8;margin-top:4px">Solemnity of Christ the King</div>
-          <blockquote>“I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you
-            welcomed me.”</blockquote>
-          <div style="color:var(--gold-light);font-weight:600">Matthew 25:34–36</div>
-          <p style="margin:20px 0 0;color:#e4e8ef">Let your light shine! Be blessed. — Msgr. Dr. Lawrence L. Ssemusu</p>
+          <div class="eyebrow">LATEST WORD FOR THE DAY</div>
+          <h2>Listen to the latest reflections</h2>
+          <p style="color:#e4e8ef">Daily reflections from Msgr. Dr. Lawrence L. Ssemusu, with the two most recent
+            recordings below.</p>
+          <a class="button button-white" href="word.html" style="margin-top:18px">Read all reflections</a>
         </div>
-        <div class="audio-card">
-          <div class="audio-top"><button class="play" type="button" aria-label="Play today’s reflection">▶</button>
-            <div><strong>Listen to Father</strong>
-              <div style="font-size:14px;color:#c9d1dd">Audio reflection · 1:26</div>
-            </div>
-          </div>
-          <div class="progress"><span></span></div>
-          <a class="button button-white" href="word.html" id="read-reflection">Read the full reflection</a>
-          <a href="word.html" style="display:block;text-align:center">Past reflections</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="podcast">
-      <h2 class="section-title">Podcast: A Word from Fr Larry</h2>
-      <div class="podcast-wrap">
-        <aside class="podcast-cover">
-          <img class="cover-banner" src="images/church-front.jpg" alt="St. Joseph Catholic Church, Nansana">
-          <img class="cover-logo" src="images/logo-st-joseph.png" alt="St. Joseph Catholic Parish emblem">
-          <h3>A Word from Fr Larry</h3>
-          <div class="host">Msgr. Dr. Lawrence L. Ssemusu<br>Parish Priest</div>
-          <p>Short reflections on the Sunday readings, the seasons of the Church and daily Christian life, from our
-            Parish Priest.</p>
-        </aside>
-        <div class="episode-list">
-          <div class="podcast-language-switch" role="group" aria-label="Podcast language">
-            <button class="podcast-language-button" type="button" data-podcast-language="en" aria-pressed="true">English</button>
-            <button class="podcast-language-button" type="button" data-podcast-language="lg" aria-pressed="false">Luganda</button>
-          </div>
-          
-          <article class="episode">
-            <div lang="en" data-podcast-language-content="en">
-              <div class="ep-meta">Thursday 3 December 2026 · 1:29</div>
-              <h3>Build on the rock</h3>
-              <p>On the memorial of Saint Francis Xavier: whoever hears Jesus' words and acts on them builds a house on rock (Matthew 7:21, 24–27).</p>
-              <audio controls preload="none" aria-label="Audio message in English: Build on the rock"></audio>
-            </div>
-            <div lang="lg" data-podcast-language-content="lg" hidden>
-              <div class="ep-meta">Lwakuna, 3 Desemba 2026 · 1:29</div>
-              <h3>Zimba ku lwazi</h3>
-              <p>Ku lunaku lwa Mutukuvu Francis Xavier: buli awulira ebigambo bya Yesu n'abikolerako azimba ennyumba ku lwazi (Matayo 7:21, 24–27).</p>
-              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Zimba ku lwazi"></audio>
-            </div>
+        <div class="reflection-audio-stack">
+          <article class="audio-card">
+            <div class="eyebrow">THURSDAY 3 DECEMBER 2026</div>
+            <h3>Build on the rock</h3>
+            <p>On the memorial of Saint Francis Xavier: whoever hears Jesus' words and acts on them builds a house on
+              rock (Matthew 7:21, 24–27).</p>
+            <audio controls preload="metadata"
+              src="Audios/Thrusday%20Dec-03-2026.ogg"
+              aria-label="Audio reflection: Build on the rock"></audio>
           </article>
-          <article class="episode">
-            <div lang="en" data-podcast-language-content="en">
-              <div class="ep-meta">Wednesday 2 December 2026 · 1:15</div>
-              <h3>Jesus feeds the crowd</h3>
-              <p>Jesus heals the sick and feeds the hungry crowd with seven loaves (Matthew 15:29–37).</p>
-              <audio controls preload="none" aria-label="Audio message in English: Jesus feeds the crowd"></audio>
-            </div>
-            <div lang="lg" data-podcast-language-content="lg" hidden>
-              <div class="ep-meta">Lwakusatu, 2 Desemba 2026 · 1:15</div>
-              <h3>Yesu aliisa ekibiina</h3>
-              <p>Yesu awonya abalwadde n'aliisa ekibiina ekyali kirumwa enjala n'emigaati musanvu (Matayo 15:29–37).</p>
-              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Yesu aliisa ekibiina"></audio>
-            </div>
+          <article class="audio-card">
+            <div class="eyebrow">WEDNESDAY 2 DECEMBER 2026</div>
+            <h3>Jesus feeds the crowd</h3>
+            <p>Jesus heals the sick and feeds the hungry crowd with seven loaves (Matthew 15:29–37).</p>
+            <audio controls preload="metadata"
+              src="Audios/Wednesday%20Dec-02-2026.ogg"
+              aria-label="Audio reflection: Jesus feeds the crowd"></audio>
           </article>
-          <article class="episode">
-            <div lang="en" data-podcast-language-content="en">
-              <div class="ep-meta">Tuesday 1 December 2026 · 1:14</div>
-              <h3>Revealed to the little ones</h3>
-              <p>Jesus rejoices that the Father reveals himself to the humble and the childlike (Luke 10:21–24).</p>
-              <audio controls preload="none" aria-label="Audio message in English: Revealed to the little ones"></audio>
-            </div>
-            <div lang="lg" data-podcast-language-content="lg" hidden>
-              <div class="ep-meta">Lwakubiri, 1 Desemba 2026 · 1:14</div>
-              <h3>Kibikkulirwa abato</h3>
-              <p>Yesu asanyuka nti Kitaffe yeebikkulira abeetoowaze n'abali ng'abaana abato (Lukka 10:21–24).</p>
-              <audio controls preload="none" aria-label="Obubaka bw'amaloboozi mu Luganda: Kibikkulirwa abato"></audio>
-            </div>
-          </article>
-          <a class="button button-gold" href="https://www.youtube.com/@STJOSEPHNANSANACATHOLICPARISH" target="_blank"
-            rel="noopener">More on our YouTube channel →</a>
         </div>
       </div>
     </section>
@@ -1396,8 +1369,8 @@
       </div>
       <div class="project-grid">
         <article class="project">
-          <div class="project-image"><img src="images/church%20exterior%201.jpeg"
-              alt="St. Joseph Nansana parish exterior"><span>Parish photo · project image pending</span></div>
+          <div class="project-image"><img src="images/Church%20project%2001.jpeg"
+              alt="St. Joseph Nansana parish exterior"></div>
           <div class="project-content">
             <h3>Ora et Labora Commercial Building</h3>
             <p>“Pray and work”: rental income that supports the parish mission and its self-sustainability.</p>
@@ -1407,7 +1380,7 @@
         </article>
         <article class="project">
           <div class="project-image"><img src="images/church%20exterior%202.jpeg"
-              alt="St. Joseph Nansana parish grounds"><span>Parish photo · project image pending</span></div>
+              alt="St. Joseph Nansana parish grounds"></div>
           <div class="project-content">
             <h3>Grotto of Mother Mary</h3>
             <p>A place of prayer to Our Lady for the rosary, quiet devotion and pilgrim visits.</p>
@@ -1417,7 +1390,7 @@
         </article>
         <article class="project">
           <div class="project-image"><img src="images/church%20interior%204.jpeg"
-              alt="Current St. Joseph parish sanctuary"><span>Parish photo · chapel image pending</span></div>
+              alt="Current St. Joseph parish sanctuary"></div>
           <div class="project-content">
             <h3>Adoration Chapel</h3>
             <p>A dedicated chapel for prayer before the Blessed Sacrament.</p>
@@ -1476,6 +1449,13 @@
     const menuButton = document.querySelector(".menu-button");
     const nav = document.querySelector("#main-nav");
     menuButton.addEventListener("click", () => { const open = nav.classList.toggle("open"); menuButton.setAttribute("aria-expanded", String(open)); });
+
+    document.addEventListener("play", event => {
+      if (!(event.target instanceof HTMLAudioElement)) return;
+      document.querySelectorAll("audio").forEach(audio => {
+        if (audio !== event.target && !audio.paused) audio.pause();
+      });
+    }, true);
 
     const podcastLanguageButtons = [...document.querySelectorAll("#podcast [data-podcast-language]")];
     const podcastLanguageContent = [...document.querySelectorAll("#podcast [data-podcast-language-content]")];
