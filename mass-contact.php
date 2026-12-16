@@ -36,7 +36,7 @@ $recipient = 'info@stjosephnansanacatholicparish.org';
 $subject = 'Message from the Mass page contact form';
 $body = "Name: {$name}\r\nContact Number: {$contact}\r\nEmail: {$email}\r\n\r\nMessage:\r\n{$message}";
 $headers = [
-    'From: St.joseph Nansana Catholic Parish <info@stjosephnansanacatholicparish.org>',
+    'From: St.Joseph Nansana Catholic Parish <info@stjosephnansanacatholicparish.org>',
     'Reply-To: ' . $email,
     'Content-Type: text/plain; charset=UTF-8'
 ];

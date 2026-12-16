@@ -24,14 +24,14 @@ if (
 }
 
 $recipient = 'info@stjosephnansanacatholicparish.org';
-$mailSubject = '[St.joseph Nansana Catholic Parish] ' . $subject;
+$mailSubject = '[St.Joseph Nansana Catholic Parish] ' . $subject;
 $body = "Name: {$name}\r\n"
     . "Phone: {$phone}\r\n"
     . 'Email: ' . ($email !== '' ? $email : 'Not provided') . "\r\n\r\n"
     . "Message:\r\n{$message}";
 
 $headers = [
-    'From: St.joseph Nansana Catholic Parish <info@stjosephnansanacatholicparish.org>',
+    'From: St.Joseph Nansana Catholic Parish <info@stjosephnansanacatholicparish.org>',
     'Content-Type: text/plain; charset=UTF-8'
 ];
 if ($email !== '') {
