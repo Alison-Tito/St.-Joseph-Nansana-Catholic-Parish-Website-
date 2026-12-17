@@ -58,7 +58,7 @@
     .project-body h3{margin:0 0 8px;color:var(--navy);font-size:27px}
     .project-body>p{margin:0 0 16px;color:var(--muted)}
     .progress-label{display:flex;justify-content:space-between;gap:10px;margin-bottom:7px;color:var(--navy);font-size:14px;font-weight:700}
-    .progress-placeholder{min-height:38px;display:grid;place-items:center;padding:6px 10px;border:1px dashed #aa9b76;border-radius:7px;background:repeating-linear-gradient(135deg,#faf7f0,#faf7f0 8px,#f2ecdf 8px,#f2ecdf 16px);color:#514a3b;font-size:13px;font-weight:700;text-align:center}
+    .project-progress{display:block;width:100%;height:10px;margin-bottom:16px;accent-color:var(--gold)}
     .project-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
     .project-facts div{padding:11px 12px;border-radius:8px;background:var(--cream)}
     .project-facts dt{color:var(--muted);font-size:13px}
@@ -177,23 +177,23 @@
       <div class="section-heading">
         <div class="eyebrow">A SHARED PARISH MISSION</div>
         <h2 id="projects-title">Current projects</h2>
-        <p>Learn about the purpose of each project. Costs, contributions received and target dates will be published after confirmation by the Finance Committee.</p>
+        <p>See each project's purpose, confirmed cost, funds raised so far and target date.</p>
       </div>
       <div class="project-grid">
         <article class="project-card" id="project-ora-et-labora">
           <figure class="project-image">
-            <img src="images/church%20exterior%201.jpeg" alt="St.Joseph Nansana Catholic Parish exterior">
-            <figcaption>Parish photo; project-specific image or architect's drawing to be added.</figcaption>
+            <img src="images/Church%20project%2001.jpeg" alt="St. Joseph Nansana parish exterior">
+            <figcaption>Ora et Labora Commercial Building</figcaption>
           </figure>
           <div class="project-body">
             <h3>Ora et Labora Commercial Building</h3>
             <p>“Pray and Work”: rental income that funds the parish's mission and helps make it self-sustaining.</p>
-            <div class="progress-label"><span>Project progress</span><span>Not yet published</span></div>
-            <div class="progress-placeholder" role="img" aria-label="Progress figures are awaiting Finance Committee confirmation">Awaiting confirmed figures</div>
+            <div class="progress-label"><span>Funds raised</span><span>Approx. Shs. 4.5bn of Shs. 6bn</span></div>
+            <progress class="project-progress" value="75" max="100" aria-label="75% of the Ora et Labora Commercial Building project cost raised">75%</progress>
             <dl class="project-facts">
-              <div><dt>Total cost</dt><dd>Awaiting confirmation</dd></div>
-              <div><dt>Raised so far</dt><dd>Awaiting confirmation</dd></div>
-              <div><dt>Target date</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Total cost</dt><dd>Approx. Shs. 6bn</dd></div>
+              <div><dt>Raised so far</dt><dd>Approx. Shs. 4.5bn</dd></div>
+              <div><dt>Target date</dt><dd>1 May 2026</dd></div>
             </dl>
             <a class="button gold" href="#ways-to-give" data-project="ora-et-labora">Give to this project</a>
           </div>
@@ -201,18 +201,18 @@
 
         <article class="project-card" id="project-grotto">
           <figure class="project-image">
-            <img src="images/church%20exterior%202.jpeg" alt="St.Joseph Nansana Catholic Parish grounds">
-            <figcaption>Parish photo; Grotto project image to be added.</figcaption>
+            <img src="images/Photo%20of%20Grotto%20Under%20Construction%202.jpeg" alt="Grotto of Mother Mary under construction">
+            <figcaption>Grotto of Mother Mary</figcaption>
           </figure>
           <div class="project-body">
             <h3>Grotto of Mother Mary</h3>
             <p>A place of prayer to Our Lady for the rosary, quiet devotion and pilgrim visits.</p>
-            <div class="progress-label"><span>Project progress</span><span>Not yet published</span></div>
-            <div class="progress-placeholder" role="img" aria-label="Progress figures are awaiting Finance Committee confirmation">Awaiting confirmed figures</div>
+            <div class="progress-label"><span>Funds raised</span><span>Shs. 21,917,000 of Shs. 173,385,513</span></div>
+            <progress class="project-progress" value="12.64" max="100" aria-label="12.64% of the Grotto of Mother Mary project cost raised">12.64%</progress>
             <dl class="project-facts">
-              <div><dt>Total cost</dt><dd>Awaiting confirmation</dd></div>
-              <div><dt>Raised so far</dt><dd>Awaiting confirmation</dd></div>
-              <div><dt>Target date</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Total cost</dt><dd>Shs. 173,385,513</dd></div>
+              <div><dt>Raised so far</dt><dd>Shs. 21,917,000</dd></div>
+              <div><dt>Target date</dt><dd>19 March 2027</dd></div>
             </dl>
             <a class="button gold" href="#ways-to-give" data-project="grotto">Give to this project</a>
           </div>
@@ -221,17 +221,17 @@
         <article class="project-card" id="project-adoration-chapel">
           <figure class="project-image">
             <img src="images/church%20interior%204.jpeg" alt="Current St.Joseph Nansana Catholic Parish sanctuary">
-            <figcaption>Current parish sanctuary; Adoration Chapel image to be added.</figcaption>
+            <figcaption>Adoration Chapel</figcaption>
           </figure>
           <div class="project-body">
             <h3>Adoration Chapel</h3>
             <p>A dedicated chapel for prayer before the Blessed Sacrament.</p>
-            <div class="progress-label"><span>Project progress</span><span>Not yet published</span></div>
-            <div class="progress-placeholder" role="img" aria-label="Progress figures are awaiting Finance Committee confirmation">Awaiting confirmed figures</div>
+            <div class="progress-label"><span>Funds raised</span><span>Shs. 4,130,000 of Shs. 23,590,000</span></div>
+            <progress class="project-progress" value="17.51" max="100" aria-label="17.51% of the Adoration Chapel project cost raised">17.51%</progress>
             <dl class="project-facts">
-              <div><dt>Total cost</dt><dd>Awaiting confirmation</dd></div>
-              <div><dt>Raised so far</dt><dd>Awaiting confirmation</dd></div>
-              <div><dt>Target date</dt><dd>Awaiting confirmation</dd></div>
+              <div><dt>Total cost</dt><dd>Shs. 23,590,000</dd></div>
+              <div><dt>Raised so far</dt><dd>Shs. 4,130,000</dd></div>
+              <div><dt>Target date</dt><dd>31 December 2026</dd></div>
             </dl>
             <a class="button gold" href="#ways-to-give" data-project="adoration-chapel">Give to this project</a>
           </div>

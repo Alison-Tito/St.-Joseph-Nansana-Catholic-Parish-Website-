@@ -184,24 +184,18 @@
 
     .hero {
       min-height: 600px;
-      background: #142842 url("images/St.Joseph%20Nasana.jpeg") center 58%/cover no-repeat;
+      background: #f2f0e8 url("images/Front%20View%20of%20St%20Joseph%20Nansana%20Catholic%20Church.jpeg") center center/cover no-repeat;
       display: flex;
       align-items: flex-end;
       position: relative
-    }
-
-    .hero:before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(90deg, rgba(20, 40, 66, .74), rgba(20, 40, 66, .12) 75%), linear-gradient(0deg, rgba(20, 40, 66, .94), rgba(20, 40, 66, .08))
     }
 
     .hero-content {
       position: relative;
       color: #fff;
       width: 100%;
-      padding: 74px 24px 64px
+      padding: 74px 24px 64px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, .85), 0 1px 2px rgba(0, 0, 0, .95)
     }
 
     .hero-content .inner {
@@ -238,6 +232,10 @@
       font-size: 20px;
       max-width: 720px;
       margin: 0 0 28px
+    }
+
+    .hero .actions .button {
+      text-shadow: none
     }
 
     .actions {
@@ -810,13 +808,34 @@
       margin: 0 0 14px
     }
 
-    .project-note {
-      margin: 12px 0;
-      padding: 10px 12px;
-      border-radius: 6px;
+    .project-status {
+      margin: 16px 0;
+      padding: 14px;
+      border-radius: 8px;
       background: var(--sand);
       color: var(--muted);
       font-size: 14px
+    }
+
+    .project-status-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 8px
+    }
+
+    .project-status-line strong {
+      color: var(--navy);
+      text-align: right
+    }
+
+    .project-status progress {
+      display: block;
+      width: 100%;
+      height: 10px;
+      margin-bottom: 10px;
+      accent-color: var(--gold)
     }
 
     .project .button-gold {
@@ -1374,17 +1393,25 @@
           <div class="project-content">
             <h3>Ora et Labora Commercial Building</h3>
             <p>“Pray and work”: rental income that supports the parish mission and its self-sustainability.</p>
-            <div class="project-note">Cost, funds raised and target date: awaiting Finance Committee confirmation.</div>
+            <div class="project-status">
+              <div class="project-status-line"><span>Funds raised</span><strong>Approx. Shs. 4.5bn of Shs. 6bn</strong></div>
+              <progress value="75" max="100" aria-label="75% of the Ora et Labora Commercial Building project cost raised">75%</progress>
+              <div class="project-status-line"><span>Target date</span><strong>1 May 2026</strong></div>
+            </div>
             <a class="button button-gold" href="give.html#project-ora-et-labora">Support this project</a>
           </div>
         </article>
         <article class="project">
-          <div class="project-image"><img src="images/church%20exterior%202.jpeg"
-              alt="St. Joseph Nansana parish grounds"></div>
+          <div class="project-image"><img src="images/Photo of Grotto Under Construction 2.jpeg"
+              alt="Grotto"></div>
           <div class="project-content">
             <h3>Grotto of Mother Mary</h3>
             <p>A place of prayer to Our Lady for the rosary, quiet devotion and pilgrim visits.</p>
-            <div class="project-note">Cost, funds raised and target date: awaiting Finance Committee confirmation.</div>
+            <div class="project-status">
+              <div class="project-status-line"><span>Funds raised</span><strong>Shs. 21,917,000 of Shs. 173,385,513</strong></div>
+              <progress value="12.64" max="100" aria-label="12.64% of the Grotto of Mother Mary project cost raised">12.64%</progress>
+              <div class="project-status-line"><span>Target date</span><strong>19 March 2027</strong></div>
+            </div>
             <a class="button button-gold" href="give.html#project-grotto">Support this project</a>
           </div>
         </article>
@@ -1394,7 +1421,11 @@
           <div class="project-content">
             <h3>Adoration Chapel</h3>
             <p>A dedicated chapel for prayer before the Blessed Sacrament.</p>
-            <div class="project-note">Cost, funds raised and target date: awaiting Finance Committee confirmation.</div>
+            <div class="project-status">
+              <div class="project-status-line"><span>Funds raised</span><strong>Shs. 4,130,000 of Shs. 23,590,000</strong></div>
+              <progress value="17.51" max="100" aria-label="17.51% of the Adoration Chapel project cost raised">17.51%</progress>
+              <div class="project-status-line"><span>Target date</span><strong>31 December 2026</strong></div>
+            </div>
             <a class="button button-gold" href="give.html#project-adoration-chapel">Support this project</a>
           </div>
         </article>
