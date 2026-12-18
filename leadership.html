@@ -75,8 +75,23 @@
     .commission-card .groups-label{display:block;margin-bottom:8px;color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.08em}
     .commission-card ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
     .commission-card li{padding:6px 10px;border-radius:999px;background:#f3f0e8;color:#403b31;font-size:14px}
+    .responsibilities{margin-top:24px}
+    .responsibilities summary{width:fit-content;cursor:pointer;list-style:none}
+    .responsibilities summary::-webkit-details-marker{display:none}
+    .responsibility-table-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:10px;background:#fff}
+    .responsibility-table{width:100%;min-width:720px;border-collapse:collapse;text-align:left}
+    .responsibility-table caption{padding:0 18px 12px;color:var(--navy);font-weight:700;text-align:left}
+    .responsibility-table th{padding:14px 18px;background:var(--navy);color:#fff;font-size:15px}
+    .responsibility-table td{padding:12px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+    .responsibility-table tr:last-child td{border-bottom:0}
+    .responsibility-table th:first-child,.responsibility-table td:first-child{width:280px}
+    .responsibility-toggle{display:flex;align-items:center;gap:10px;width:100%;padding:0;border:0;background:transparent;color:var(--navy);font:700 16px "Source Sans 3",sans-serif;text-align:left;cursor:pointer}
+    .responsibility-toggle:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .responsibility-toggle-icon{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border:1px solid var(--gold);border-radius:50%;font-size:21px;line-height:1}
+    .responsibility-list{margin:0;padding-left:22px;color:var(--muted)}
+    .responsibility-list li{padding:3px 0}
     .governance header{background:#1f3a5f}
-    .sanctification header{background:#28665e}
+    .sanctifying header{background:#28665e}
     .pastoral header{background:#8a6d12}
     .teaching header{background:#76514b}
     .councils{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -200,7 +215,7 @@
     <section class="section" aria-labelledby="priests-heading">
       <div class="section-heading"><div class="eyebrow">MEET THE TEAM</div><h2 id="priests-heading">Our priests</h2></div>
       <div class="priest-grid">
-        <article class="priest-card photo-card"><img class="priest-photo" src="images/Fr.%20Kato%20Andrew.jpeg.jpeg" alt="Rev. Fr. Andrew Kato"><div><h3>Rev. Fr. Andrew Kato</h3><p class="role">Assistant Parish Priest · Head of Sanctification</p><p>Leads the parish’s liturgy and sacramental ministry.</p></div></article>
+        <article class="priest-card photo-card"><img class="priest-photo" src="images/Fr.%20Kato%20Andrew.jpeg.jpeg" alt="Rev. Fr. Andrew Kato"><div><h3>Rev. Fr. Andrew Kato</h3><p class="role">Assistant Parish Priest · Head of Sanctifying</p><p>Leads the parish’s liturgy and sacramental ministry.</p></div></article>
         <article class="priest-card photo-card"><img class="priest-photo" src="images/Fr%20Ssemaganda%20John%20Stephen-St.%20Joseph%20Catholic%20Parish,%20Nansana.jpg" alt="Rev. Fr. John Stephen Ssemaganda"><div><h3>Rev. Fr. John Stephen Ssemaganda</h3><p class="role">Curate · Head of Pastoral Commission</p><p>Serves pastoral care and outreach to families and the community.</p></div></article>
         <article class="priest-card photo-card"><img class="priest-photo" src="images/Fr%20Ssentamu%20Cleophas.jpg.jpeg" alt="Rev. Fr. Cleophas Ssentamu"><div><h3>Rev. Fr. Cleophas Ssentamu</h3><p class="role">Curate · Head of Teaching Commission</p><p>Supports education and formation in the faith.</p></div></article>
         <article class="priest-card photo-card"><img class="priest-photo" src="images/Fr%20Walakira%20Samuel.jpg" alt="Rev. Fr. Samuel Walakira"><div><h3>Rev. Fr. Samuel Walakira</h3><p class="role">Curate · Chaplain, St. Joseph’s Secondary School</p><p>Serves the school community as chaplain.</p></div></article>
@@ -217,8 +232,8 @@
             <header><h3>Governance</h3><p class="head">Led by Msgr. Dr. Lawrence L. Ssemusu</p></header>
             <div class="commission-body"><p class="purpose">Good leadership, administration, finance and development of the parish.</p><span class="groups-label">GROUPS &amp; STRUCTURES</span><ul><li>Parish Pastoral Council</li><li>Finance Committee</li><li>Development Committee</li><li>SACCO</li></ul></div>
           </article>
-          <article class="commission-card sanctification">
-            <header><h3>Sanctification</h3><p class="head">Led by Rev. Fr. Andrew Kato</p></header>
+          <article class="commission-card sanctifying">
+            <header><h3>Sanctifying</h3><p class="head">Led by Rev. Fr. Andrew Kato</p></header>
             <div class="commission-body"><p class="purpose">Liturgy and the sacraments.</p><span class="groups-label">Groups under it</span><ul><li>Liturgy</li><li>Choirs</li><li>Altar servers</li><li>Sacrament preparation</li><li>Prayer groups</li></ul></div>
           </article>
           <article class="commission-card pastoral">
@@ -226,10 +241,48 @@
             <div class="commission-body"><p class="purpose">Pastoral care and outreach to families, the sick and the needy.</p><span class="groups-label">GROUPS &amp; STRUCTURES</span><ul><li>Sub-parishes &amp; SCCs</li><li>Associations</li><li>Charity</li><li>Outreach</li></ul></div>
           </article>
           <article class="commission-card teaching">
-            <header><h3>Teaching</h3><p class="head">Led by Rev. Fr. Cleophas Ssentamu</p></header>
-            <div class="commission-body"><p class="purpose">Education and formation in the faith.</p><span class="groups-label">GROUPS &amp; STRUCTURES</span><ul><li>Schools</li><li>Catechism</li><li>Sunday school</li><li>Youth formation</li><li>Leaders’ seminars</li></ul></div>
+            <header><h3>Teaching</h3><p class="head">Led by Rev. Fr. Walakira Samuel</p></header>
+            <div class="commission-body"><p class="purpose">Education and formation in the faith.</p><span class="groups-label">GROUPS &amp; STRUCTURES</span><ul><li>Sunday School</li><li>Youth</li><li>Good samaritans</li></ul></div>
           </article>
         </div>
+        <details class="responsibilities">
+          <summary class="button gold">View Priests’ Responsibilities</summary>
+          <p class="draft-note">Responsibilities effective Monday, 19 October 2026.</p>
+          <div class="responsibility-table-wrap">
+            <table class="responsibility-table">
+              <caption class="groups-label">Priests and their responsibilities</caption>
+              <thead>
+                <tr><th scope="col">Priest</th><th scope="col">Responsibilities</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><button class="responsibility-toggle" type="button" aria-expanded="false" aria-controls="responsibilities-lawrence"><span class="responsibility-toggle-icon" aria-hidden="true">+</span><span>Msgr. Dr. Lawrence L. Ssemusu</span></button></td>
+                  <td><ul class="responsibility-list" id="responsibilities-lawrence" hidden><li>Parish Priest and Head of the Governing Commission</li><li>Parish Helpers (Abakozi)</li><li>Parish projects</li><li>Chaplain to the Sisters</li></ul></td>
+                </tr>
+                <tr>
+                  <td><button class="responsibility-toggle" type="button" aria-expanded="false" aria-controls="responsibilities-john"><span class="responsibility-toggle-icon" aria-hidden="true">+</span><span>Rev. Fr. John Stephen Ssemaganda</span></button></td>
+                  <td><ul class="responsibility-list" id="responsibilities-john" hidden><li>Amaka n’Obufumbo</li><li>Abakyala Abakatoliki</li><li>Abaami Abakatoliki</li><li>Sunday and weekly pastoral programme</li><li>Chaplain to Centenary Bank</li></ul></td>
+                </tr>
+                <tr>
+                  <td><button class="responsibility-toggle" type="button" aria-expanded="false" aria-controls="responsibilities-andrew"><span class="responsibility-toggle-icon" aria-hidden="true">+</span><span>Rev. Fr. Andrew Kato</span></button></td>
+                  <td><ul class="responsibility-list" id="responsibilities-andrew" hidden><li>Head of the Sanctifying Commission</li><li>Liturgy</li><li>Teaching of Catechism and all arrangements</li><li>Treasurers</li><li>Choirs</li><li>Ushers</li><li>Catechists</li><li>Chairperson of Priests’ House Meetings</li><li>Representative to the Parish Executive</li><li>Chaplain of St. Jude SACCO</li></ul></td>
+                </tr>
+                <tr>
+                  <td><button class="responsibility-toggle" type="button" aria-expanded="false" aria-controls="responsibilities-samuel"><span class="responsibility-toggle-icon" aria-hidden="true">+</span><span>Rev. Fr. Samuel Walakira</span></button></td>
+                  <td><ul class="responsibility-list" id="responsibilities-samuel" hidden><li>Youth (Abavubuka)</li><li>Children (Abaana)</li><li>Oratorio</li><li>Elderly (Bajjajja n’Abakadde)</li><li>Social Communications</li><li>Charismatic Renewal</li><li>Xaverians</li><li>Good Samaritans (Abasamaria Abalungi)</li><li>Chaplain, Nansana St. Joseph’s SS</li></ul></td>
+                </tr>
+                <tr>
+                  <td><button class="responsibility-toggle" type="button" aria-expanded="false" aria-controls="responsibilities-cleophas"><span class="responsibility-toggle-icon" aria-hidden="true">+</span><span>Rev. Fr. Cleophas Ssentamu</span></button></td>
+                  <td><ul class="responsibility-list" id="responsibilities-cleophas" hidden><li>Head of the Teaching Commission</li><li>In charge of schools</li><li>Seminarians</li><li>Altar servers</li><li>Secretary of Priests’ House Meetings</li><li>Priests’ dining and store</li><li>Justice and Peace (Obwenkanya n’Eddembe)</li><li>Abalwadde n’Ebyobulamu (Sick and Health)</li></ul></td>
+                </tr>
+                <tr>
+                  <td><button class="responsibility-toggle" type="button" aria-expanded="false" aria-controls="responsibilities-charles"><span class="responsibility-toggle-icon" aria-hidden="true">+</span><span>Rev. Fr. Charles Muhigirwa</span></button></td>
+                  <td><ul class="responsibility-list" id="responsibilities-charles" hidden><li>Head Teacher, Nansana St. Joseph SS</li><li>Chaplain, Sacred Heart of Jesus</li><li>Chaplain, Bannajje</li><li>Chaplain, BannaYozefu</li><li>Chaplain, Banna Yuda</li><li>Chaplain, Uganda Martyrs</li><li>Chaplain, Ssekiriba kya Ttaka</li></ul></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -266,6 +319,16 @@
     const menuButton=document.querySelector(".menu-button");
     const nav=document.querySelector("#main-nav");
     menuButton.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));});
+
+    document.querySelectorAll(".responsibility-toggle").forEach(button => {
+      button.addEventListener("click", () => {
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        const target = document.getElementById(button.getAttribute("aria-controls"));
+        button.setAttribute("aria-expanded", String(!expanded));
+        target.hidden = expanded;
+        button.querySelector(".responsibility-toggle-icon").textContent = expanded ? "+" : "−";
+      });
+    });
   </script>
 </body>
 </html>

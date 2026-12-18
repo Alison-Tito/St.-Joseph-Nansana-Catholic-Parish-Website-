@@ -424,11 +424,11 @@
       display: grid;
       grid-template-columns: 1fr 1.25fr;
       gap: 48px;
-      align-items: center
+      align-items: start
     }
 
     .welcome img {
-      height: 400px;
+      height: 480px;
       width: 100%;
       object-fit: contain;
       object-position: center;
@@ -440,6 +440,14 @@
       font-size: 44px;
       color: var(--navy);
       margin: 8px 0 16px
+    }
+
+    .welcome-toggle {
+      margin-top: 8px;
+      border: 0;
+      font-family: inherit;
+      font-size: inherit;
+      cursor: pointer
     }
 
     .section-title {
@@ -554,6 +562,11 @@
       object-fit: cover;
       border-radius: 8px;
       margin: 16px 0
+    }
+
+    #news .card img {
+      height: 220px;
+      object-fit: contain
     }
 
     .card ul {
@@ -1101,7 +1114,7 @@
       }
 
       .welcome img {
-        height: 300px
+        height: 360px
       }
 
       .welcome h2,
@@ -1219,13 +1232,26 @@
       <img src="images/Msgr. Dr. Lawrence L. Ssemusu.jpg" alt="Msgr. Dr. Lawrence L. Ssemusu, Parish Priest">
       <div>
         <div class="eyebrow">A WORD OF WELCOME</div>
-        <h2>You are part of this family</h2>
-        <p>Whether you have prayed with us for years, have just moved into Nansana, or are visiting from afar, you are
-          part of this family. Under the care of St. Joseph, protector of the Holy Family, we gather to worship, serve
-          the needy, and build a parish that sustains itself in body and soul.</p>
-        <p>Come and pray with us.</p>
-        <div class="signature">Msgr. Dr. Lawrence L. Ssemusu</div>
-        <div class="muted">Parish Priest</div>
+        <h2>WELCOME TO ST. JOSEPH NANSANA CATHOLIC PARISH</h2>
+        <p><strong>With St. Joseph, We Pray, Work and Serve Together.</strong></p>
+        <p>Dear Brothers and Sisters in Christ,</p>
+        <p>Welcome to the official website of St. Joseph Nansana Catholic Parish! It is my joy and privilege to welcome you to this online home of our Faith Community. Whether you are a parishioner, a visitor, a friend or someone seeking to know more about our Catholic Faith, we are delighted to have you with us.</p>
+        <div id="welcome-full-message" hidden>
+          <p>St. Joseph Nansana Catholic Parish is a family of faith, prayer, love and service, built through the dedication, sacrifice and commitment of many people over the years. We are deeply grateful to the Founding Father of this Parish, <strong>Rev. Fr. Dominic MwebeSsepuuya</strong>, whose vision, hard work, commitment and pastoral leadership laid a strong foundation upon which we continue to build. We also sincerely appreciate all the priests, religious, parish leaders, benefactors and Christians who have contributed to the growth and development of this Parish. Their invaluable service and generosity remain part of our cherished history.</p>
+          <p>On Friday, 4th September 2026, I was privileged to begin a new chapter in the life of this Parish following my appointment and arrival as Parish Priest. I am deeply grateful to the Archbishop of Kampala, the Most Rev. Paul Ssemogerere, for entrusting me with this responsibility. I warmly thank the priests, parish leadership and the entire Christian community for the welcome and support extended to me. I look forward to walking this journey of faith with you as we continue building on the good work already accomplished.</p>
+          <p>As we look to the future, we must remember that <strong>the growth of a Parish is the responsibility of every member of its Christian family.</strong> A Parish does not grow through the efforts of the Parish Priest or a few leaders alone. It grows when every Christian recognises that he or she has a role to play. Through prayer, active participation in the life of the Church, generous giving, responsible leadership, good stewardship, evangelisation and service to one another, we can make our Parish a vibrant home of faith and a beacon of hope in our community.</p>
+          <p>Our guiding motto, <em>“With St. Joseph, We Pray, Work and Serve Together,”</em> is both an invitation and a commitment. Like our Patron, St. Joseph, may we be people of deep faith, humility, hard work, obedience and unwavering dedication to God's mission.</p>
+          <p>Two great devotions should particularly guide our spiritual journey as a Parish: Adoration of the Blessed Sacrament and Devotion to the Blessed Virgin Mary. These should be central to our life of faith and our relationship with Christ. In this spirit, our initial efforts are directed towards making the Adoration Chapel fully functional and constructing a Grotto in honour of Our Lady. We desire to make these two sacred places centres of prayer, contemplation, spiritual renewal and deeper intimacy with the Lord. May the Eucharistic Lord draw us closer to Himself, and may the Blessed Virgin Mary lead us always to her Son, Jesus Christ.</p>
+          <p>I encourage every parishioner to take ownership of our Parish, protect its heritage, support its programmes and participate actively in its mission. Let us welcome one another, care for the vulnerable, nurture our young people, encourage vocations and make our Parish a home where everyone encounters the love and mercy of Jesus Christ.</p>
+          <p>May this website strengthen our communion, keep us informed, bring us closer together and provide a platform through which we share our faith, activities, achievements and aspirations.</p>
+          <p>Together, let us pray, work and serve; together, let us grow; and together, let us build a Parish of which we can all be proud.</p>
+          <p>May St. Joseph, our Patron and Model of Faithful Service, intercede for us and guide our Parish family. And may Mother Mary intercede for us. May God bless St. Joseph Nansana Catholic Parish abundantly.</p>
+          <p><strong>Welcome home!</strong></p>
+          <div class="signature">Msgr. Dr. Lawrence L. Ssemusu</div>
+          <div class="muted">Parish Priest</div>
+          <div>St. Joseph Nansana Catholic Parish<br>Archdiocese of Kampala</div>
+        </div>
+        <button class="button button-gold welcome-toggle" id="welcome-toggle" type="button" aria-expanded="false" aria-controls="welcome-full-message">Continue reading</button>
         <a class="text-link" href="about.html">About our parish →</a>
       </div>
     </section>
@@ -1265,23 +1291,22 @@
       <h2 class="section-title">News from the parish and the Church</h2>
       <div class="card-grid">
         <article class="card">
-          <h3>Parish News</h3><img src="images/church%20interior%201.jpeg" alt="Parish church interior"><strong>Welcome
+          <h3>Parish News</h3><img src="images/church2.jpg" alt="Parish church interior"><strong>Welcome
             to our renewed parish website</strong>
           <div class="muted">28 November 2026</div>
           <ul>
-            <li>Advent begins Sunday 29 November</li>
             <li>Building our future: parish projects</li>
           </ul><a href="news.html">All parish news →</a>
         </article>
         <article class="card">
-          <h3>Archdiocese of Kampala</h3><img src="images/church%20exterior%201.jpeg" alt="St. Joseph Parish">
+          <h3>Archdiocese of Kampala</h3><img src="images/Archdiocesan.jpg" alt="St. Joseph Parish">
           <ul>
             <li>Archdiocesan news and pastoral updates</li>
             <li>Events across the Archdiocese</li>
-          </ul><a href="https://klarchdiocese.org.ug/" target="_blank" rel="noopener">Archdiocese website →</a>
+          </ul><a href="https://uctvuganda.org/category/new/archdiocesan-news/" target="_blank" rel="noopener">Archdiocese website →</a>
         </article>
         <article class="card">
-          <h3>From the Vatican</h3><img src="images/church%20interior%203.jpeg" alt="Parish altar">
+          <h3>From the Vatican</h3><img src="images/vitican%20img.jpg" alt="Parish altar">
           <ul>
             <li>Read the latest news from Vatican News</li>
             <li>Reflections and papal messages</li>
@@ -1476,6 +1501,15 @@
     const menuButton = document.querySelector(".menu-button");
     const nav = document.querySelector("#main-nav");
     menuButton.addEventListener("click", () => { const open = nav.classList.toggle("open"); menuButton.setAttribute("aria-expanded", String(open)); });
+
+    const welcomeToggle = document.querySelector("#welcome-toggle");
+    const welcomeFullMessage = document.querySelector("#welcome-full-message");
+    welcomeToggle.addEventListener("click", () => {
+      const isExpanded = welcomeToggle.getAttribute("aria-expanded") === "true";
+      welcomeToggle.setAttribute("aria-expanded", String(!isExpanded));
+      welcomeFullMessage.hidden = isExpanded;
+      welcomeToggle.textContent = isExpanded ? "Continue reading" : "Read less";
+    });
 
     document.addEventListener("play", event => {
       if (!(event.target instanceof HTMLAudioElement)) return;

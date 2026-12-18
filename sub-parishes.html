@@ -55,7 +55,13 @@
     .subparish-card{padding:20px;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;background:#fff}
     .subparish-card[hidden]{display:none}
     .subparish-card h3{margin:0 0 8px;color:var(--navy);font-size:24px}
-    .subparish-card p{margin:0;color:var(--muted)}
+    .subparish-card p{margin:0 0 14px;color:var(--muted)}
+    .subparish-card details{border-top:1px solid var(--line);padding-top:12px}
+    .subparish-card summary{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--navy);font-weight:700;cursor:pointer;list-style:none}
+    .subparish-card summary::-webkit-details-marker{display:none}
+    .subparish-card summary::after{content:"+";display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border:1px solid var(--gold);border-radius:50%;color:var(--navy);font-size:21px;line-height:1}
+    .subparish-card details[open] summary::after{content:"−"}
+    .community-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;margin:12px 0 0;padding-left:20px;color:var(--muted)}
     .no-results{padding:18px;border:1px solid var(--line);border-radius:10px;background:#fff}
     .action-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
     .button{display:inline-block;padding:11px 17px;border-radius:8px;background:var(--navy);color:#fff;font-size:15px;font-weight:700;text-decoration:none}
@@ -144,7 +150,7 @@
       <div class="stats">
         <div class="stat"><strong>15</strong><span>Sub-parishes</span></div>
         <div class="stat"><strong>82</strong><span>Small Christian Communities</span></div>
-        <div class="stat"><strong>14</strong><span>Names currently listed</span></div>
+        <div class="stat"><strong>15</strong><span>Sub-parish leaders listed</span></div>
       </div>
 
       <div class="search-box">
@@ -154,24 +160,25 @@
       </div>
 
       <div class="subparish-grid" id="subparish-grid">
-        <article class="subparish-card"><h3>St. Joseph’s Gganda</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Kizito Bujuuko</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Yoana Muzeei Kireka</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Mary’s Kigoma</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Balikuddembe Kyebando</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Matia Mulumba Nansana</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Peter’s Nansana</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Francis Kabulengwa</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Andrew’s Kabumbi</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Kizito Musanvu / Kumunaana</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>Christ the King Kyebando</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Mugagga</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Ponsiano</h3><p>Sub-parish and outstation</p></article>
-        <article class="subparish-card"><h3>St. Jude Kawoko</h3><p>Sub-parish and outstation</p></article>
+        <article class="subparish-card"><h3>St. Kizito Bujuuko</h3><p>Sub-parish leader: Assiimwe Experito</p><details><summary>Small Christian Communities (6)</summary><ul class="community-list"><li>St. Yakobobuuzaabalyawo</li><li>St. Paul</li><li>St. Tereza</li><li>St. Matia Mulumba</li><li>St. Ponsiano</li><li>St. Jude</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Andrew Kabumbi</h3><p>Sub-parish leader: Ssemuju Peter</p><details><summary>Small Christian Communities (3)</summary><ul class="community-list"><li>St. Bruno</li><li>St. Mary’s</li><li>St. Joseph</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Matia Mulumba</h3><p>Sub-parish leader: Nakajugo Jane</p><details><summary>Small Christian Communities (3)</summary><ul class="community-list"><li>St. Gyavira</li><li>St. Mugagga</li><li>St. Gozagangoza</li></ul></details></article>
+        <article class="subparish-card"><h3>Christ the King</h3><p>Sub-parish leader: Ssentongo Joseph</p><details><summary>Small Christian Communities (5)</summary><ul class="community-list"><li>St. Dominical</li><li>St. Ponsiano</li><li>St. Luka</li><li>St. Paul</li><li>St. Mary’s</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Mugagga</h3><p>Sub-parish leader: Matovu Sabastian</p><details><summary>Small Christian Communities (6)</summary><ul class="community-list"><li>St. Joseph</li><li>St. Kizito</li><li>St. Mary’s</li><li>St. Maria Gorret</li><li>St. Tereza</li><li>St. Jude</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Joseph Gganda</h3><p>Sub-parish leader: Bandekere Emma</p><details><summary>Small Christian Communities (13)</summary><ul class="community-list"><li>St. Monica</li><li>St. Paul</li><li>St. Gozagagonza</li><li>St. Kalori Lwanga</li><li>St. Anthony</li><li>St. Mbaaga</li><li>St. Yuda Tadeo</li><li>St. Balikunddembe</li><li>St. Andrew</li><li>St. Bruno</li><li>St. Kizito</li><li>St. Mugagga</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Y.M.M. Kireka</h3><p>Sub-parish leader: Namatovu Beatrice</p><details><summary>Small Christian Communities (7)</summary><ul class="community-list"><li>St. Paul</li><li>St. Joseph</li><li>St. Francis</li><li>St. Jude</li><li>St. Anthony</li><li>St. Matia Mulumba</li><li>Bikiira Maria Owe Fatima</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Ponsiano</h3><p>Sub-parish leader: Ssembatya Jane</p><details><summary>Small Christian Communities (4)</summary><ul class="community-list"><li>St. Bruno</li><li>St. Kizito</li><li>St. Matia Mulumba</li><li>St. Andrew</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Peters</h3><p>Sub-parish leader: Kakko Amansi</p><details><summary>Small Christian Communities (7)</summary><ul class="community-list"><li>St. Mark</li><li>St. Francis</li><li>St. Charles Lwanga</li><li>St. Luka</li><li>St. Mary’s</li><li>St. Henry</li><li>St. Lawrence</li><li>St. Kaloli Lwanga</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Francis Kabulengwa</h3><p>Sub-parish leader: Bakuga Daniel</p><details><summary>Small Christian Communities (6)</summary><ul class="community-list"><li>St. Mugagga</li><li>St. Charles Lwanga</li><li>St. Matia Mulumba</li><li>St. Tereza</li><li>St. Jude</li><li>St. Kizito</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Mary’s Kigoma</h3><p>Sub-parish leader: Twebuze Carol</p><details><summary>Small Christian Communities (3)</summary><ul class="community-list"><li>St. Matia Mulumba</li><li>St. Balikuddembe</li><li>St. Mugagga</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Y.M.M. Nansana</h3><p>Sub-parish leader: Kasasa Timothy</p><details><summary>Small Christian Communities (3)</summary><ul class="community-list"><li>St. Ponsiano</li><li>St. Antanas</li><li>St. Aloysious</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Balikuddembe Kyebando</h3><p>Sub-parish leader: Kigozi Teddy</p><details><summary>Small Christian Communities (8)</summary><ul class="community-list"><li>St. Mbaaga</li><li>St. Yoana Maria Muzeeyi</li><li>St. Antanas</li><li>St. Mary’s</li><li>St. Bruno</li><li>St. Noah Mwagali</li><li>St. Ambrose</li><li>St. Charles Lwanga</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Jude Kawoko</h3><p>Sub-parish leader: Ssenyonga Francis</p><details><summary>Small Christian Communities (3)</summary><ul class="community-list"><li>St. Kizito</li><li>St. Yoana Maria Muzeeyi</li><li>St. Balikuddembe</li></ul></details></article>
+        <article class="subparish-card"><h3>St. Kizito 7/8/5</h3><p>Sub-parish leader: Nsereko Frank</p><details><summary>Small Christian Communities (5)</summary><ul class="community-list"><li>St. Mugagga</li><li>St. Charles Lwanga</li><li>St. Buzabalyaawo</li><li>St. Stephen</li><li>St. Denis</li></ul></details></article>
       </div>
       <p class="no-results" id="no-results" hidden>No sub-parishes match your search.</p>
 
-      <p class="confirm-note">The fifteenth sub-parish and full leader contacts are still to be confirmed. Please contact the parish office if you need help finding your nearest community.</p>
+      <p class="confirm-note">Community names and leaders are shown as provided in the parish list. Please contact the parish office if you need help finding your nearest community.</p>
       <div class="action-row">
         <a class="button gold" href="mass.html#outstations">View Sunday Mass times</a>
         <a class="button" href="contact-us.html?group=Sub-parishes%20and%20SCCs#contact-us-5">Find my sub-parish</a>
